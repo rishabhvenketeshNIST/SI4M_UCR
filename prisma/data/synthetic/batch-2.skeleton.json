@@ -1,0 +1,4271 @@
+[
+ {
+  "n": 26,
+  "title": "Bioreactor feeding strategy optimization with Gaussian process models",
+  "organizationType": [
+   "manufacturer"
+  ],
+  "organizationSize": "100to500",
+  "contactConsent": "yes",
+  "submitterRole": "Quality engineer",
+  "publishName": "yes",
+  "maturity": "pilotPoc",
+  "outcomeClassification": "partialSuccess",
+  "regulatedProcess": "no",
+  "processType": "batch",
+  "businessSector": [
+   "biomanufacturing"
+  ],
+  "subDomain": [
+   "productionOperations"
+  ],
+  "isa95Level": [
+   "l2"
+  ],
+  "priorApproach": "manual",
+  "priorEffort": "na",
+  "analyticalGoal": [
+   "prescriptive"
+  ],
+  "aiTechnologyType": [
+   "taskSpecificMl"
+  ],
+  "taskSpecificMlTypes": [
+   "reinforcementLearning",
+   "gaussianProcess"
+  ],
+  "foundationModelTypes": [],
+  "knowledgePhysicsTypes": [],
+  "interactionModel": "humanOnTheLoop",
+  "directUsers": [
+   "processAutomationEngineer",
+   "machineOperator"
+  ],
+  "quantifiedBenefit": {
+   "selected": [
+    "throughput",
+    "cycleTime"
+   ],
+   "percent": {
+    "throughput": 30,
+    "cycleTime": 4
+   }
+  },
+  "investment": "under50k",
+  "paybackPeriod": "6to18mo",
+  "barriersToScale": [
+   "dataAvailability"
+  ],
+  "dataInteropChallenges": [
+   "contextualization"
+  ],
+  "safetyCritical": "yes",
+  "severity": "moderate",
+  "operatorTrainingRequired": "yes",
+  "verificationScope": [
+   "outputVerified"
+  ],
+  "verificationMethod": [],
+  "monitoringCadence": [
+   "adHoc"
+  ],
+  "monitoringScope": [
+   "modelDrift",
+   "humanReview"
+  ],
+  "failureManagement": [
+   "degraded",
+   "continuesNormally"
+  ],
+  "standardsUsed": [
+   "mtconnect",
+   "profinet"
+  ],
+  "gapCategories": [
+   "documentation"
+  ],
+  "criticalGap": "documentation",
+  "futureStandardsImpact": [
+   "trust",
+   "interoperability"
+  ],
+  "priorityOpportunity": "implementationGuide",
+  "roadmapPriorities": {
+   "timeframe": {
+    "fundamental": "mid",
+    "readiness": "na",
+    "evaluation": "mid",
+    "guardrails": "long",
+    "humanAiTeaming": "mid",
+    "taskSpecific": "na",
+    "derisking": "long",
+    "functionalSafety": "near"
+   },
+   "notes": {}
+  },
+  "deploymentLocation": [
+   "edge"
+  ],
+  "trainingLocation": [
+   "edge"
+  ],
+  "digitalInfrastructure": [
+   "none"
+  ],
+  "rolloutScale": "limited",
+  "availability": "onDemand",
+  "dataSources": [
+   "documents",
+   "scada",
+   "machineStatus",
+   "operatorInput"
+  ],
+  "dataCharacteristics": [
+   "nearRealTime",
+   "historical",
+   "partiallyLabeled"
+  ],
+  "aiFunction": [
+   "schedulePlan"
+  ],
+  "aiOutput": [
+   "dashboard",
+   "prediction"
+  ],
+  "systemInteraction": [
+   "recommendsToHumans"
+  ],
+  "developmentApproach": [
+   "coDeveloped",
+   "inHouse"
+  ],
+  "digitalTwinUsed": "no",
+  "modelLifecycle": "fixed",
+  "trustFactor": "accuracy",
+  "transferability": "medium",
+  "roadmapNoteRows": [],
+  "textFields": [
+   "summary",
+   "manufacturingTask",
+   "narrative",
+   "intendedOutcome",
+   "actualOutcome",
+   "overrideAuthority",
+   "riskMitigation",
+   "standardsShortfall",
+   "gapDetail",
+   "dataModalityVolume",
+   "latencyRequirement",
+   "trainingBasis",
+   "keyLessons",
+   "informalPractices",
+   "failureRootCause"
+  ]
+ },
+ {
+  "n": 27,
+  "title": "Layered knowledge-graph digital twin of an engine assembly line",
+  "organizationType": [
+   "technologyProvider"
+  ],
+  "organizationSize": "500plus",
+  "contactConsent": "yes",
+  "submitterRole": "Product manager",
+  "publishName": "yes",
+  "maturity": "conceptRd",
+  "outcomeClassification": "tooEarly",
+  "regulatedProcess": "yes",
+  "processType": "batch",
+  "businessSector": [
+   "automotive"
+  ],
+  "subDomain": [
+   "productionOperations"
+  ],
+  "isa95Level": [
+   "l3",
+   "l4"
+  ],
+  "priorApproach": "manual",
+  "priorEffort": "fewPersonHours",
+  "analyticalGoal": [
+   "prescriptive"
+  ],
+  "aiTechnologyType": [
+   "knowledgePhysicsModel"
+  ],
+  "taskSpecificMlTypes": [],
+  "foundationModelTypes": [],
+  "knowledgePhysicsTypes": [
+   "worldModel"
+  ],
+  "interactionModel": "humanOnTheLoop",
+  "directUsers": [
+   "machineOperator",
+   "dataScientist"
+  ],
+  "quantifiedBenefit": {
+   "selected": [
+    "notYetMeasured"
+   ],
+   "percent": {}
+  },
+  "investment": "50to250k",
+  "paybackPeriod": "unknown",
+  "barriersToScale": [
+   "ioVerification",
+   "lackOfTrust",
+   "organizational"
+  ],
+  "dataInteropChallenges": [],
+  "safetyCritical": "yes",
+  "severity": "moderate",
+  "operatorTrainingRequired": "yes",
+  "verificationScope": [
+   "none"
+  ],
+  "verificationMethod": [
+   "digitalTwinSim"
+  ],
+  "monitoringCadence": [
+   "continuous"
+  ],
+  "monitoringScope": [
+   "accuracy"
+  ],
+  "failureManagement": [
+   "humanTakesOver"
+  ],
+  "standardsUsed": [
+   "aas",
+   "automationml"
+  ],
+  "gapCategories": [
+   "safetyRisk"
+  ],
+  "criticalGap": "safetyRisk",
+  "futureStandardsImpact": [
+   "aiPerformance"
+  ],
+  "priorityOpportunity": "ontology",
+  "roadmapPriorities": {
+   "timeframe": {
+    "fundamental": "na",
+    "readiness": "near",
+    "evaluation": "long",
+    "guardrails": "long",
+    "humanAiTeaming": "mid",
+    "taskSpecific": "near",
+    "derisking": "near",
+    "functionalSafety": "near"
+   },
+   "notes": {}
+  },
+  "deploymentLocation": [
+   "hybrid"
+  ],
+  "trainingLocation": [
+   "privateCloud"
+  ],
+  "digitalInfrastructure": [
+   "knowledgeGraph",
+   "verticalData"
+  ],
+  "rolloutScale": "limited",
+  "availability": "continuous",
+  "dataSources": [
+   "processMeasurements",
+   "history",
+   "scada"
+  ],
+  "dataCharacteristics": [
+   "batch",
+   "labeled"
+  ],
+  "aiFunction": [
+   "optimize"
+  ],
+  "aiOutput": [
+   "recommendedAction"
+  ],
+  "systemInteraction": [
+   "recommendsToHumans"
+  ],
+  "developmentApproach": [
+   "inHouse",
+   "openSource"
+  ],
+  "digitalTwinUsed": "yes",
+  "modelLifecycle": "unknown",
+  "roadmapNoteRows": [
+   "derisking"
+  ],
+  "textFields": [
+   "summary",
+   "manufacturingTask",
+   "narrative",
+   "intendedOutcome",
+   "actualOutcome",
+   "overrideAuthority",
+   "riskMitigation",
+   "standardsShortfall",
+   "gapDetail",
+   "dataModalityVolume",
+   "latencyRequirement",
+   "regulatoryFramework",
+   "trainingBasis",
+   "digitalTwinDescription",
+   "openSourceTools"
+  ]
+ },
+ {
+  "n": 28,
+  "title": "Micro-stoppage root-cause clustering on high-speed filling lines",
+  "organizationType": [
+   "manufacturer"
+  ],
+  "organizationSize": "20to100",
+  "contactConsent": "yes",
+  "submitterRole": "Plant manager",
+  "publishName": "yes",
+  "maturity": "scaling",
+  "outcomeClassification": "success",
+  "regulatedProcess": "no",
+  "processType": "batch",
+  "businessSector": [
+   "consumerGoods"
+  ],
+  "subDomain": [
+   "productionOperations"
+  ],
+  "isa95Level": [
+   "l3"
+  ],
+  "priorApproach": "ruleBased",
+  "priorEffort": "longer",
+  "analyticalGoal": [
+   "diagnostic",
+   "prescriptive"
+  ],
+  "aiTechnologyType": [
+   "taskSpecificMl"
+  ],
+  "taskSpecificMlTypes": [
+   "clustering",
+   "Transformer (time series)"
+  ],
+  "foundationModelTypes": [],
+  "knowledgePhysicsTypes": [],
+  "interactionModel": "humanInTheLoop",
+  "directUsers": [
+   "processAutomationEngineer"
+  ],
+  "quantifiedBenefit": {
+   "selected": [
+    "throughput",
+    "downtime"
+   ],
+   "percent": {
+    "throughput": 18,
+    "downtime": 6
+   }
+  },
+  "investment": "250kTo1m",
+  "paybackPeriod": "over18mo",
+  "barriersToScale": [
+   "lackOfTrust",
+   "modelReliability"
+  ],
+  "dataInteropChallenges": [],
+  "safetyCritical": "no",
+  "severity": "",
+  "operatorTrainingRequired": "no",
+  "verificationScope": [
+   "outputVerified",
+   "wholeSystem"
+  ],
+  "verificationMethod": [
+   "heldOut",
+   "abShadow"
+  ],
+  "monitoringCadence": [
+   "continuous"
+  ],
+  "monitoringScope": [],
+  "failureManagement": [
+   "humanTakesOver",
+   "fallbackRules"
+  ],
+  "standardsUsed": [
+   "packml",
+   "isa88",
+   "mqtt",
+   "uns"
+  ],
+  "gapCategories": [
+   "dataFormats",
+   "conformity",
+   "safetyRisk"
+  ],
+  "criticalGap": "dataFormats",
+  "futureStandardsImpact": [
+   "fasterDeployment"
+  ],
+  "priorityOpportunity": "implementationGuide",
+  "roadmapPriorities": {
+   "timeframe": {
+    "fundamental": "near",
+    "readiness": "near",
+    "evaluation": "mid",
+    "guardrails": "mid",
+    "humanAiTeaming": "long",
+    "taskSpecific": "mid",
+    "derisking": "long",
+    "functionalSafety": "mid"
+   },
+   "notes": {}
+  },
+  "deploymentLocation": [
+   "fog",
+   "factoryServer"
+  ],
+  "trainingLocation": [
+   "publicCloud"
+  ],
+  "digitalInfrastructure": [
+   "verticalData",
+   "horizontalData"
+  ],
+  "rolloutScale": "site",
+  "availability": "continuous",
+  "dataSources": [
+   "processMeasurements",
+   "mes"
+  ],
+  "dataCharacteristics": [
+   "realTime",
+   "partiallyLabeled"
+  ],
+  "aiFunction": [
+   "diagnose",
+   "recommend"
+  ],
+  "aiOutput": [
+   "alert",
+   "prediction"
+  ],
+  "systemInteraction": [
+   "recommendsToHumans"
+  ],
+  "developmentApproach": [
+   "coDeveloped"
+  ],
+  "digitalTwinUsed": "no",
+  "modelLifecycle": "fixed",
+  "trustFactor": "accuracy",
+  "transferability": "high",
+  "rdNeeded": "yes",
+  "gapTimeframe": "long",
+  "roadmapNoteRows": [
+   "readiness"
+  ],
+  "textFields": [
+   "summary",
+   "manufacturingTask",
+   "narrative",
+   "intendedOutcome",
+   "actualOutcome",
+   "overrideAuthority",
+   "riskMitigation",
+   "standardsShortfall",
+   "gapDetail",
+   "dataModalityVolume",
+   "latencyRequirement",
+   "standardVersions",
+   "keyLessons",
+   "informalPractices",
+   "gapTitle",
+   "publishedStandards",
+   "inDevelopmentStandards",
+   "recommendation",
+   "currentAlternative",
+   "addressingOrganizations",
+   "rdDetail"
+  ]
+ },
+ {
+  "n": 29,
+  "title": "Adaptive machining parameter tuning from spindle load signals",
+  "organizationType": [
+   "manufacturer"
+  ],
+  "organizationSize": "100to500",
+  "contactConsent": "yes",
+  "submitterRole": "Continuous improvement lead",
+  "publishName": "no",
+  "maturity": "scaling",
+  "outcomeClassification": "partialSuccess",
+  "regulatedProcess": "no",
+  "processType": "discrete",
+  "businessSector": [
+   "aerospace"
+  ],
+  "subDomain": [
+   "productionOperations",
+   "processPlanning"
+  ],
+  "isa95Level": [
+   "l1",
+   "l2"
+  ],
+  "priorApproach": "manual",
+  "priorEffort": "fewPersonHours",
+  "analyticalGoal": [
+   "prescriptive",
+   "predictive"
+  ],
+  "aiTechnologyType": [
+   "taskSpecificMl"
+  ],
+  "taskSpecificMlTypes": [
+   "reinforcementLearning",
+   "Transformer (time series)"
+  ],
+  "foundationModelTypes": [],
+  "knowledgePhysicsTypes": [],
+  "interactionModel": "fullyAutonomous",
+  "directUsers": [
+   "processAutomationEngineer"
+  ],
+  "quantifiedBenefit": {
+   "selected": [
+    "downtime"
+   ],
+   "percent": {
+    "downtime": 35
+   }
+  },
+  "investment": "250kTo1m",
+  "paybackPeriod": "6to18mo",
+  "barriersToScale": [
+   "legacyIntegration",
+   "standardsInteroperability",
+   "costRoi"
+  ],
+  "dataInteropChallenges": [
+   "contextualization"
+  ],
+  "safetyCritical": "no",
+  "severity": "",
+  "operatorTrainingRequired": "no",
+  "verificationScope": [
+   "databaseVerified"
+  ],
+  "verificationMethod": [
+   "benchmark",
+   "heldOut"
+  ],
+  "monitoringCadence": [
+   "periodic"
+  ],
+  "monitoringScope": [
+   "dataDrift"
+  ],
+  "failureManagement": [
+   "continuesNormally",
+   "humanTakesOver"
+  ],
+  "standardsUsed": [
+   "modbus",
+   "sparkplug",
+   "mqtt"
+  ],
+  "gapCategories": [
+   "conformity",
+   "dataFormats"
+  ],
+  "criticalGap": "dataFormats",
+  "futureStandardsImpact": [
+   "trust"
+  ],
+  "priorityOpportunity": "ontology",
+  "roadmapPriorities": {
+   "timeframe": {
+    "fundamental": "near",
+    "readiness": "near",
+    "evaluation": "mid",
+    "guardrails": "mid",
+    "humanAiTeaming": "near",
+    "taskSpecific": "na",
+    "derisking": "mid",
+    "functionalSafety": "near"
+   },
+   "notes": {}
+  },
+  "deploymentLocation": [
+   "onDevice"
+  ],
+  "trainingLocation": [
+   "privateCloud"
+  ],
+  "digitalInfrastructure": [
+   "none"
+  ],
+  "rolloutScale": "multiSite",
+  "availability": "onDemand",
+  "dataSources": [
+   "mes",
+   "plc"
+  ],
+  "dataCharacteristics": [
+   "realTime",
+   "historical",
+   "partiallyLabeled"
+  ],
+  "aiFunction": [
+   "controlActuate",
+   "predict",
+   "autoExecute"
+  ],
+  "aiOutput": [
+   "controlCommand",
+   "alert"
+  ],
+  "systemInteraction": [
+   "readOnly"
+  ],
+  "developmentApproach": [
+   "coDeveloped"
+  ],
+  "digitalTwinUsed": "no",
+  "modelLifecycle": "periodicRetrain",
+  "trustFactor": "traceability",
+  "transferability": "high",
+  "roadmapNoteRows": [
+   "humanAiTeaming"
+  ],
+  "textFields": [
+   "summary",
+   "manufacturingTask",
+   "narrative",
+   "intendedOutcome",
+   "actualOutcome",
+   "overrideAuthority",
+   "riskMitigation",
+   "standardsShortfall",
+   "gapDetail",
+   "dataModalityVolume",
+   "latencyRequirement",
+   "keyLessons",
+   "informalPractices",
+   "failureRootCause"
+  ]
+ },
+ {
+  "n": 30,
+  "title": "Autonomous crane scheduling in a steel coil yard",
+  "organizationType": [
+   "manufacturer"
+  ],
+  "organizationSize": "under20",
+  "contactConsent": "no",
+  "submitterRole": "Maintenance manager",
+  "publishName": "yes",
+  "maturity": "fullyScaled",
+  "outcomeClassification": "success",
+  "regulatedProcess": "yes",
+  "processType": "continuous",
+  "businessSector": [
+   "Steel"
+  ],
+  "subDomain": [
+   "productionOperations",
+   "supplyChainLogistics"
+  ],
+  "isa95Level": [
+   "l3"
+  ],
+  "priorApproach": "notDone",
+  "priorEffort": "fewPersonHours",
+  "analyticalGoal": [
+   "prescriptive"
+  ],
+  "aiTechnologyType": [
+   "agenticAi",
+   "taskSpecificMl"
+  ],
+  "taskSpecificMlTypes": [
+   "reinforcementLearning"
+  ],
+  "foundationModelTypes": [],
+  "knowledgePhysicsTypes": [],
+  "interactionModel": "humanAiTeaming",
+  "directUsers": [
+   "machineOperator"
+  ],
+  "quantifiedBenefit": {
+   "selected": [
+    "cost"
+   ],
+   "percent": {
+    "cost": 8
+   }
+  },
+  "investment": "250kTo1m",
+  "paybackPeriod": "6to18mo",
+  "barriersToScale": [
+   "organizational"
+  ],
+  "dataInteropChallenges": [],
+  "safetyCritical": "yes",
+  "severity": "severe",
+  "operatorTrainingRequired": "no",
+  "verificationScope": [
+   "outputVerified",
+   "databaseVerified"
+  ],
+  "verificationMethod": [],
+  "monitoringCadence": [
+   "continuous"
+  ],
+  "monitoringScope": [],
+  "failureManagement": [
+   "fallbackRules",
+   "safetyFallback"
+  ],
+  "standardsUsed": [
+   "iso42001",
+   "a2a"
+  ],
+  "gapCategories": [
+   "safetyRisk",
+   "terminology"
+  ],
+  "criticalGap": "safetyRisk",
+  "futureStandardsImpact": [
+   "regulatoryApproval",
+   "scalability",
+   "aiPerformance"
+  ],
+  "priorityOpportunity": "benchmarks",
+  "roadmapPriorities": {
+   "timeframe": {
+    "fundamental": "near",
+    "readiness": "na",
+    "evaluation": "mid",
+    "guardrails": "mid",
+    "humanAiTeaming": "near",
+    "taskSpecific": "near",
+    "derisking": "mid",
+    "functionalSafety": "near"
+   },
+   "notes": {}
+  },
+  "deploymentLocation": [
+   "hybrid"
+  ],
+  "trainingLocation": [
+   "factoryServer"
+  ],
+  "digitalInfrastructure": [
+   "verticalData"
+  ],
+  "rolloutScale": "site",
+  "availability": "continuous",
+  "dataSources": [
+   "scada",
+   "processMeasurements",
+   "operatorInput"
+  ],
+  "dataCharacteristics": [
+   "batch",
+   "partiallyLabeled"
+  ],
+  "aiFunction": [
+   "recommend"
+  ],
+  "aiOutput": [
+   "controlCommand"
+  ],
+  "systemInteraction": [
+   "recommendsToHumans"
+  ],
+  "developmentApproach": [
+   "inHouse"
+  ],
+  "digitalTwinUsed": "yes",
+  "modelLifecycle": "periodicRetrain",
+  "masArchitecture": [
+   "hierarchical"
+  ],
+  "agentCapabilities": [
+   "planning",
+   "learning"
+  ],
+  "coordinationProtocol": [
+   "mcp"
+  ],
+  "orchestration": "centralOrchestrator",
+  "trustFactor": "traceability",
+  "transferability": "high",
+  "roadmapNoteRows": [],
+  "textFields": [
+   "summary",
+   "manufacturingTask",
+   "narrative",
+   "intendedOutcome",
+   "actualOutcome",
+   "overrideAuthority",
+   "riskMitigation",
+   "standardsShortfall",
+   "gapDetail",
+   "dataModalityVolume",
+   "latencyRequirement",
+   "regulatoryFramework",
+   "digitalTwinDescription",
+   "openSourceTools",
+   "standardVersions",
+   "agentRoles",
+   "humanOversight",
+   "agentGuardrails",
+   "keyLessons",
+   "informalPractices"
+  ]
+ },
+ {
+  "n": 31,
+  "title": "Transformer-based virtual metrology for plasma etch chambers",
+  "organizationType": [
+   "technologyProvider"
+  ],
+  "organizationSize": "100to500",
+  "contactConsent": "yes",
+  "submitterRole": "Field application engineer",
+  "publishName": "yes",
+  "maturity": "scaling",
+  "outcomeClassification": "success",
+  "regulatedProcess": "no",
+  "processType": "continuous",
+  "businessSector": [
+   "semiconductor"
+  ],
+  "subDomain": [
+   "productionOperations",
+   "qualityControl"
+  ],
+  "isa95Level": [
+   "l2",
+   "l3"
+  ],
+  "priorApproach": "manual",
+  "priorEffort": "fewPersonDays",
+  "analyticalGoal": [
+   "diagnostic",
+   "prescriptive"
+  ],
+  "aiTechnologyType": [
+   "taskSpecificMl"
+  ],
+  "taskSpecificMlTypes": [
+   "clustering"
+  ],
+  "foundationModelTypes": [],
+  "knowledgePhysicsTypes": [],
+  "interactionModel": "humanAiTeaming",
+  "directUsers": [
+   "machineOperator",
+   "cLevel",
+   "processAutomationEngineer"
+  ],
+  "quantifiedBenefit": {
+   "selected": [
+    "throughput",
+    "cost",
+    "downtime"
+   ],
+   "percent": {
+    "throughput": 17,
+    "cost": 25,
+    "downtime": 18
+   }
+  },
+  "investment": "250kTo1m",
+  "paybackPeriod": "unknown",
+  "barriersToScale": [
+   "modelReliability",
+   "organizational"
+  ],
+  "dataInteropChallenges": [],
+  "safetyCritical": "no",
+  "severity": "",
+  "operatorTrainingRequired": "no",
+  "verificationScope": [
+   "databaseVerified"
+  ],
+  "verificationMethod": [],
+  "monitoringCadence": [
+   "notMonitored"
+  ],
+  "monitoringScope": [],
+  "failureManagement": [
+   "continuesNormally"
+  ],
+  "standardsUsed": [
+   "sql",
+   "mtconnect",
+   "rest"
+  ],
+  "gapCategories": [
+   "documentation",
+   "metricsKpis"
+  ],
+  "criticalGap": "metricsKpis",
+  "futureStandardsImpact": [
+   "reducedCost",
+   "trust"
+  ],
+  "priorityOpportunity": "implementationGuide",
+  "roadmapPriorities": {
+   "timeframe": {
+    "fundamental": "na",
+    "readiness": "long",
+    "evaluation": "mid",
+    "guardrails": "mid",
+    "humanAiTeaming": "long",
+    "taskSpecific": "near",
+    "derisking": "long",
+    "functionalSafety": "near"
+   },
+   "notes": {}
+  },
+  "deploymentLocation": [
+   "edge",
+   "hybrid"
+  ],
+  "trainingLocation": [
+   "edge"
+  ],
+  "digitalInfrastructure": [
+   "verticalData"
+  ],
+  "rolloutScale": "site",
+  "availability": "productionHours",
+  "dataSources": [
+   "energy",
+   "machineStatus",
+   "scada",
+   "plc"
+  ],
+  "dataCharacteristics": [
+   "historical",
+   "partiallyLabeled"
+  ],
+  "aiFunction": [
+   "diagnose",
+   "controlActuate"
+  ],
+  "aiOutput": [
+   "prediction",
+   "dashboard"
+  ],
+  "systemInteraction": [
+   "bidirectional"
+  ],
+  "developmentApproach": [
+   "vendor"
+  ],
+  "digitalTwinUsed": "no",
+  "modelLifecycle": "continuousRetrain",
+  "trustFactor": "humanOversight",
+  "transferability": "medium",
+  "rdNeeded": "no",
+  "gapTimeframe": "mid",
+  "roadmapNoteRows": [
+   "guardrails"
+  ],
+  "textFields": [
+   "summary",
+   "manufacturingTask",
+   "narrative",
+   "intendedOutcome",
+   "actualOutcome",
+   "overrideAuthority",
+   "riskMitigation",
+   "standardsShortfall",
+   "gapDetail",
+   "dataModalityVolume",
+   "latencyRequirement",
+   "keyLessons",
+   "informalPractices",
+   "gapTitle",
+   "publishedStandards",
+   "inDevelopmentStandards",
+   "recommendation",
+   "currentAlternative",
+   "addressingOrganizations"
+  ]
+ },
+ {
+  "n": 32,
+  "title": "Glass furnace temperature profile optimization",
+  "organizationType": [
+   "technologyProvider"
+  ],
+  "organizationSize": "100to500",
+  "contactConsent": "no",
+  "submitterRole": "Solutions architect",
+  "publishName": "yes",
+  "maturity": "pilotPoc",
+  "outcomeClassification": "tooEarly",
+  "regulatedProcess": "no",
+  "processType": "continuous",
+  "businessSector": [
+   "Glass"
+  ],
+  "subDomain": [
+   "productionOperations"
+  ],
+  "isa95Level": [
+   "l2"
+  ],
+  "priorApproach": "manual",
+  "priorEffort": "fewPersonDays",
+  "analyticalGoal": [
+   "prescriptive"
+  ],
+  "aiTechnologyType": [
+   "taskSpecificMl",
+   "knowledgePhysicsModel"
+  ],
+  "taskSpecificMlTypes": [
+   "reinforcementLearning"
+  ],
+  "foundationModelTypes": [],
+  "knowledgePhysicsTypes": [
+   "physicsBased"
+  ],
+  "interactionModel": "humanInTheLoop",
+  "directUsers": [
+   "supervisor",
+   "processAutomationEngineer"
+  ],
+  "quantifiedBenefit": {
+   "selected": [
+    "notYetMeasured"
+   ],
+   "percent": {}
+  },
+  "investment": "50to250k",
+  "paybackPeriod": "unknown",
+  "barriersToScale": [
+   "modelReliability",
+   "legacyIntegration",
+   "regulatory"
+  ],
+  "dataInteropChallenges": [
+   "contextualization",
+   "dataQuality"
+  ],
+  "safetyCritical": "no",
+  "severity": "",
+  "operatorTrainingRequired": "no",
+  "verificationScope": [
+   "inputVerified"
+  ],
+  "verificationMethod": [
+   "expertReview"
+  ],
+  "monitoringCadence": [
+   "continuous"
+  ],
+  "monitoringScope": [
+   "modelDrift",
+   "automatedValidation"
+  ],
+  "failureManagement": [],
+  "standardsUsed": [
+   "none"
+  ],
+  "gapCategories": [
+   "testMethods",
+   "workforce"
+  ],
+  "criticalGap": "testMethods",
+  "futureStandardsImpact": [
+   "interoperability",
+   "scalability",
+   "regulatoryApproval"
+  ],
+  "priorityOpportunity": "metadataProvenance",
+  "roadmapPriorities": {
+   "timeframe": {
+    "fundamental": "near",
+    "readiness": "mid",
+    "evaluation": "near",
+    "guardrails": "near",
+    "humanAiTeaming": "long",
+    "taskSpecific": "na",
+    "derisking": "near",
+    "functionalSafety": "near"
+   },
+   "notes": {}
+  },
+  "deploymentLocation": [
+   "edge"
+  ],
+  "trainingLocation": [
+   "edge"
+  ],
+  "digitalInfrastructure": [
+   "knowledgeGraph"
+  ],
+  "rolloutScale": "limited",
+  "availability": "productionHours",
+  "dataSources": [
+   "operatorInput",
+   "mes",
+   "scada",
+   "history"
+  ],
+  "dataCharacteristics": [
+   "realTime",
+   "unlabeled"
+  ],
+  "aiFunction": [
+   "schedulePlan"
+  ],
+  "aiOutput": [
+   "controlCommand",
+   "recommendedAction"
+  ],
+  "systemInteraction": [
+   "recommendsToHumans"
+  ],
+  "developmentApproach": [
+   "vendor",
+   "openSource"
+  ],
+  "digitalTwinUsed": "yes",
+  "modelLifecycle": "continuousRetrain",
+  "rdNeeded": "maybe",
+  "gapTimeframe": "long",
+  "roadmapNoteRows": [],
+  "textFields": [
+   "summary",
+   "manufacturingTask",
+   "narrative",
+   "intendedOutcome",
+   "actualOutcome",
+   "overrideAuthority",
+   "riskMitigation",
+   "standardsShortfall",
+   "gapDetail",
+   "dataModalityVolume",
+   "latencyRequirement",
+   "digitalTwinDescription",
+   "openSourceTools",
+   "gapTitle",
+   "publishedStandards",
+   "inDevelopmentStandards",
+   "recommendation",
+   "currentAlternative",
+   "addressingOrganizations",
+   "rdDetail"
+  ]
+ },
+ {
+  "n": 33,
+  "title": "Textile loom stoppage prediction and operator dispatch",
+  "organizationType": [
+   "manufacturer"
+  ],
+  "organizationSize": "20to100",
+  "contactConsent": "yes",
+  "submitterRole": "Quality engineer",
+  "publishName": "no",
+  "maturity": "pilotPoc",
+  "outcomeClassification": "inconclusive",
+  "regulatedProcess": "no",
+  "processType": "hybrid",
+  "businessSector": [
+   "Textiles"
+  ],
+  "subDomain": [
+   "productionOperations",
+   "maintenanceAssetMgmt"
+  ],
+  "isa95Level": [
+   "l2",
+   "l3"
+  ],
+  "priorApproach": "manual",
+  "priorEffort": "longer",
+  "analyticalGoal": [
+   "predictive",
+   "diagnostic"
+  ],
+  "aiTechnologyType": [
+   "taskSpecificMl"
+  ],
+  "taskSpecificMlTypes": [
+   "regression",
+   "reinforcementLearning",
+   "LSTM / sequence model"
+  ],
+  "foundationModelTypes": [],
+  "knowledgePhysicsTypes": [],
+  "interactionModel": "fullyAutonomous",
+  "directUsers": [
+   "supervisor",
+   "machineOperator"
+  ],
+  "quantifiedBenefit": {
+   "selected": [
+    "notYetMeasured"
+   ],
+   "percent": {}
+  },
+  "investment": "under50k",
+  "paybackPeriod": "unknown",
+  "barriersToScale": [
+   "organizational",
+   "dataAvailability"
+  ],
+  "dataInteropChallenges": [
+   "dataQuality"
+  ],
+  "safetyCritical": "no",
+  "severity": "",
+  "operatorTrainingRequired": "yes",
+  "verificationScope": [
+   "wholeSystem",
+   "outputVerified"
+  ],
+  "verificationMethod": [
+   "heldOut"
+  ],
+  "monitoringCadence": [
+   "notMonitored"
+  ],
+  "monitoringScope": [
+   "noFormal"
+  ],
+  "failureManagement": [
+   "humanTakesOver",
+   "degraded"
+  ],
+  "standardsUsed": [
+   "mqtt",
+   "opcUa",
+   "sparkplug",
+   "packml"
+  ],
+  "gapCategories": [
+   "testMethods",
+   "dataFormats"
+  ],
+  "criticalGap": "dataFormats",
+  "futureStandardsImpact": [
+   "aiPerformance"
+  ],
+  "priorityOpportunity": "implementationGuide",
+  "roadmapPriorities": {
+   "timeframe": {
+    "fundamental": "near",
+    "readiness": "mid",
+    "evaluation": "near",
+    "guardrails": "long",
+    "humanAiTeaming": "long",
+    "taskSpecific": "mid",
+    "derisking": "near",
+    "functionalSafety": "na"
+   },
+   "notes": {}
+  },
+  "deploymentLocation": [
+   "privateCloud"
+  ],
+  "trainingLocation": [
+   "factoryServer"
+  ],
+  "digitalInfrastructure": [
+   "horizontalData",
+   "verticalData"
+  ],
+  "rolloutScale": "limited",
+  "availability": "productionHours",
+  "dataSources": [
+   "history",
+   "plc",
+   "scada",
+   "operatorInput"
+  ],
+  "dataCharacteristics": [
+   "batch",
+   "partiallyLabeled"
+  ],
+  "aiFunction": [
+   "forecast",
+   "detectClassify",
+   "autoExecute"
+  ],
+  "aiOutput": [
+   "recommendedAction"
+  ],
+  "systemInteraction": [
+   "controlsEquipment"
+  ],
+  "developmentApproach": [
+   "inHouse",
+   "coDeveloped"
+  ],
+  "digitalTwinUsed": "no",
+  "modelLifecycle": "fixed",
+  "trustFactor": "regulatoryCompliance",
+  "transferability": "high",
+  "rdNeeded": "no",
+  "gapTimeframe": "near",
+  "roadmapNoteRows": [
+   "derisking"
+  ],
+  "textFields": [
+   "summary",
+   "manufacturingTask",
+   "narrative",
+   "intendedOutcome",
+   "actualOutcome",
+   "overrideAuthority",
+   "riskMitigation",
+   "standardsShortfall",
+   "gapDetail",
+   "dataModalityVolume",
+   "latencyRequirement",
+   "trainingBasis",
+   "keyLessons",
+   "informalPractices",
+   "failureRootCause",
+   "gapTitle",
+   "publishedStandards",
+   "inDevelopmentStandards",
+   "recommendation",
+   "currentAlternative",
+   "addressingOrganizations"
+  ]
+ },
+ {
+  "n": 34,
+  "title": "Generative scheduling assistant for aircraft final assembly stations",
+  "organizationType": [
+   "government"
+  ],
+  "organizationSize": "100to500",
+  "contactConsent": "yes",
+  "submitterRole": "Research engineer",
+  "publishName": "yes",
+  "maturity": "fullyScaled",
+  "outcomeClassification": "success",
+  "regulatedProcess": "no",
+  "processType": "discrete",
+  "businessSector": [
+   "aerospace",
+   "defense"
+  ],
+  "subDomain": [
+   "productionOperations"
+  ],
+  "isa95Level": [
+   "l3",
+   "l4"
+  ],
+  "priorApproach": "manual",
+  "priorEffort": "na",
+  "analyticalGoal": [
+   "prescriptive",
+   "diagnostic"
+  ],
+  "aiTechnologyType": [
+   "foundationModel",
+   "agenticAi"
+  ],
+  "taskSpecificMlTypes": [],
+  "foundationModelTypes": [
+   "llm"
+  ],
+  "knowledgePhysicsTypes": [],
+  "interactionModel": "humanOnTheLoop",
+  "directUsers": [
+   "itSpecialist",
+   "supervisor"
+  ],
+  "quantifiedBenefit": {
+   "selected": [
+    "cycleTime",
+    "cost"
+   ],
+   "percent": {
+    "cost": 11
+   }
+  },
+  "investment": "250kTo1m",
+  "paybackPeriod": "6to18mo",
+  "barriersToScale": [
+   "safetyAssurance",
+   "databaseVerification"
+  ],
+  "dataInteropChallenges": [],
+  "safetyCritical": "yes",
+  "severity": "moderate",
+  "operatorTrainingRequired": "no",
+  "verificationScope": [
+   "inputVerified"
+  ],
+  "verificationMethod": [
+   "benchmark",
+   "fieldTrial"
+  ],
+  "monitoringCadence": [
+   "adHoc"
+  ],
+  "monitoringScope": [
+   "accuracy"
+  ],
+  "failureManagement": [
+   "mustStop",
+   "humanTakesOver"
+  ],
+  "standardsUsed": [
+   "graphql",
+   "rest"
+  ],
+  "gapCategories": [
+   "metricsKpis",
+   "conformity",
+   "documentation"
+  ],
+  "criticalGap": "documentation",
+  "futureStandardsImpact": [
+   "aiPerformance",
+   "reducedCost"
+  ],
+  "priorityOpportunity": "dataModel",
+  "roadmapPriorities": {
+   "timeframe": {
+    "fundamental": "near",
+    "readiness": "near",
+    "evaluation": "mid",
+    "guardrails": "near",
+    "humanAiTeaming": "mid",
+    "taskSpecific": "na",
+    "derisking": "near",
+    "functionalSafety": "near"
+   },
+   "notes": {}
+  },
+  "deploymentLocation": [
+   "hybrid"
+  ],
+  "trainingLocation": [
+   "privateCloud"
+  ],
+  "digitalInfrastructure": [
+   "horizontalData"
+  ],
+  "rolloutScale": "multiSite",
+  "availability": "periodic",
+  "dataSources": [
+   "scada",
+   "energy",
+   "operatorInput",
+   "documents"
+  ],
+  "dataCharacteristics": [
+   "realTime",
+   "labeled"
+  ],
+  "aiFunction": [
+   "recommend",
+   "detectClassify",
+   "generate"
+  ],
+  "aiOutput": [
+   "controlCommand"
+  ],
+  "systemInteraction": [
+   "bidirectional"
+  ],
+  "developmentApproach": [
+   "inHouse"
+  ],
+  "digitalTwinUsed": "no",
+  "modelLifecycle": "periodicRetrain",
+  "masArchitecture": [
+   "federated"
+  ],
+  "agentCapabilities": [
+   "negotiation",
+   "toolCalling",
+   "memory"
+  ],
+  "coordinationProtocol": [
+   "mcp"
+  ],
+  "orchestration": "centralOrchestrator",
+  "trustFactor": "accuracy",
+  "transferability": "medium",
+  "roadmapNoteRows": [],
+  "textFields": [
+   "summary",
+   "manufacturingTask",
+   "narrative",
+   "intendedOutcome",
+   "actualOutcome",
+   "overrideAuthority",
+   "riskMitigation",
+   "standardsShortfall",
+   "gapDetail",
+   "dataModalityVolume",
+   "latencyRequirement",
+   "foundationModelUsed",
+   "openSourceTools",
+   "standardVersions",
+   "agentRoles",
+   "humanOversight",
+   "agentGuardrails",
+   "keyLessons",
+   "informalPractices"
+  ]
+ },
+ {
+  "n": 35,
+  "title": "Vision-based kitting verification before robotic cell start",
+  "organizationType": [
+   "technologyProvider"
+  ],
+  "organizationSize": "100to500",
+  "contactConsent": "yes",
+  "submitterRole": "Solutions architect",
+  "publishName": "yes",
+  "maturity": "pilotPoc",
+  "outcomeClassification": "tooEarly",
+  "regulatedProcess": "no",
+  "processType": "discrete",
+  "businessSector": [
+   "automotive"
+  ],
+  "subDomain": [
+   "productionOperations",
+   "qualityControl"
+  ],
+  "isa95Level": [
+   "l1",
+   "l2"
+  ],
+  "priorApproach": "ruleBased",
+  "priorEffort": "na",
+  "analyticalGoal": [
+   "diagnostic"
+  ],
+  "aiTechnologyType": [
+   "taskSpecificMl"
+  ],
+  "taskSpecificMlTypes": [
+   "cnn"
+  ],
+  "foundationModelTypes": [],
+  "knowledgePhysicsTypes": [],
+  "interactionModel": "humanInTheLoop",
+  "directUsers": [
+   "machineOperator"
+  ],
+  "quantifiedBenefit": {
+   "selected": [
+    "notYetMeasured"
+   ],
+   "percent": {}
+  },
+  "investment": "50to250k",
+  "paybackPeriod": "6to18mo",
+  "barriersToScale": [
+   "regulatory"
+  ],
+  "dataInteropChallenges": [],
+  "safetyCritical": "yes",
+  "severity": "moderate",
+  "operatorTrainingRequired": "yes",
+  "verificationScope": [
+   "outputVerified"
+  ],
+  "verificationMethod": [
+   "expertReview",
+   "abShadow"
+  ],
+  "monitoringCadence": [
+   "continuous"
+  ],
+  "monitoringScope": [
+   "automatedValidation"
+  ],
+  "failureManagement": [
+   "humanTakesOver",
+   "unknown"
+  ],
+  "standardsUsed": [
+   "mtconnect",
+   "ethernetIp"
+  ],
+  "gapCategories": [
+   "testMethods",
+   "dataFormats"
+  ],
+  "criticalGap": "dataFormats",
+  "futureStandardsImpact": [
+   "aiPerformance",
+   "scalability"
+  ],
+  "priorityOpportunity": "interopApi",
+  "roadmapPriorities": {
+   "timeframe": {
+    "fundamental": "near",
+    "readiness": "na",
+    "evaluation": "long",
+    "guardrails": "near",
+    "humanAiTeaming": "near",
+    "taskSpecific": "mid",
+    "derisking": "na",
+    "functionalSafety": "mid"
+   },
+   "notes": {}
+  },
+  "deploymentLocation": [
+   "edge"
+  ],
+  "trainingLocation": [
+   "unknown"
+  ],
+  "digitalInfrastructure": [
+   "verticalData"
+  ],
+  "rolloutScale": "limited",
+  "availability": "continuous",
+  "dataSources": [
+   "processMeasurements",
+   "operatorInput",
+   "machineStatus"
+  ],
+  "dataCharacteristics": [
+   "historical",
+   "batch",
+   "partiallyLabeled"
+  ],
+  "aiFunction": [
+   "detectClassify"
+  ],
+  "aiOutput": [
+   "recommendedAction",
+   "prediction"
+  ],
+  "systemInteraction": [
+   "readOnly"
+  ],
+  "developmentApproach": [
+   "inHouse",
+   "research"
+  ],
+  "digitalTwinUsed": "yes",
+  "modelLifecycle": "fixed",
+  "roadmapNoteRows": [
+   "fundamental",
+   "evaluation"
+  ],
+  "textFields": [
+   "summary",
+   "manufacturingTask",
+   "narrative",
+   "intendedOutcome",
+   "actualOutcome",
+   "overrideAuthority",
+   "riskMitigation",
+   "standardsShortfall",
+   "gapDetail",
+   "dataModalityVolume",
+   "latencyRequirement",
+   "trainingBasis",
+   "digitalTwinDescription",
+   "openSourceTools"
+  ]
+ },
+ {
+  "n": 36,
+  "title": "Tire-building drum setup optimization from historical build data",
+  "organizationType": [
+   "manufacturer"
+  ],
+  "organizationSize": "100to500",
+  "contactConsent": "yes",
+  "submitterRole": "Continuous improvement lead",
+  "publishName": "yes",
+  "maturity": "conceptRd",
+  "outcomeClassification": "partialSuccess",
+  "regulatedProcess": "no",
+  "processType": "hybrid",
+  "businessSector": [
+   "automotive",
+   "Rubber"
+  ],
+  "subDomain": [
+   "productionOperations"
+  ],
+  "isa95Level": [
+   "l2"
+  ],
+  "priorApproach": "ruleBased",
+  "priorEffort": "withinPersonHour",
+  "analyticalGoal": [
+   "prescriptive",
+   "diagnostic"
+  ],
+  "aiTechnologyType": [
+   "taskSpecificMl"
+  ],
+  "taskSpecificMlTypes": [
+   "reinforcementLearning"
+  ],
+  "foundationModelTypes": [],
+  "knowledgePhysicsTypes": [],
+  "interactionModel": "humanInTheLoop",
+  "directUsers": [
+   "machineOperator",
+   "supervisor",
+   "processAutomationEngineer"
+  ],
+  "quantifiedBenefit": {
+   "selected": [
+    "notYetMeasured"
+   ],
+   "percent": {}
+  },
+  "investment": "under50k",
+  "paybackPeriod": "unknown",
+  "barriersToScale": [
+   "organizational"
+  ],
+  "dataInteropChallenges": [],
+  "safetyCritical": "yes",
+  "severity": "catastrophic",
+  "operatorTrainingRequired": "no",
+  "verificationScope": [
+   "wholeSystem",
+   "databaseVerified"
+  ],
+  "verificationMethod": [
+   "expertReview"
+  ],
+  "monitoringCadence": [
+   "continuous"
+  ],
+  "monitoringScope": [
+   "accuracy",
+   "humanReview"
+  ],
+  "failureManagement": [],
+  "standardsUsed": [
+   "profinet",
+   "ethernetIp"
+  ],
+  "gapCategories": [
+   "terminology"
+  ],
+  "criticalGap": "terminology",
+  "futureStandardsImpact": [
+   "aiPerformance"
+  ],
+  "priorityOpportunity": "conformanceTesting",
+  "roadmapPriorities": {
+   "timeframe": {
+    "fundamental": "mid",
+    "readiness": "mid",
+    "evaluation": "na",
+    "guardrails": "na",
+    "humanAiTeaming": "near",
+    "taskSpecific": "near",
+    "derisking": "mid",
+    "functionalSafety": "near"
+   },
+   "notes": {}
+  },
+  "deploymentLocation": [
+   "factoryServer",
+   "fog"
+  ],
+  "trainingLocation": [
+   "factoryServer"
+  ],
+  "digitalInfrastructure": [
+   "verticalData"
+  ],
+  "rolloutScale": "limited",
+  "availability": "continuous",
+  "dataSources": [
+   "operatorInput",
+   "plc",
+   "history",
+   "scada"
+  ],
+  "dataCharacteristics": [
+   "realTime",
+   "batch",
+   "partiallyLabeled"
+  ],
+  "aiFunction": [
+   "optimize",
+   "detectClassify"
+  ],
+  "aiOutput": [
+   "dashboard",
+   "setpoint"
+  ],
+  "systemInteraction": [
+   "recommendsToHumans"
+  ],
+  "developmentApproach": [
+   "inHouse",
+   "vendor"
+  ],
+  "digitalTwinUsed": "no",
+  "modelLifecycle": "vendorManaged",
+  "trustFactor": "humanOversight",
+  "transferability": "low",
+  "roadmapNoteRows": [
+   "taskSpecific"
+  ],
+  "textFields": [
+   "summary",
+   "manufacturingTask",
+   "narrative",
+   "intendedOutcome",
+   "actualOutcome",
+   "overrideAuthority",
+   "riskMitigation",
+   "standardsShortfall",
+   "gapDetail",
+   "dataModalityVolume",
+   "latencyRequirement",
+   "keyLessons",
+   "informalPractices",
+   "failureRootCause"
+  ]
+ },
+ {
+  "n": 37,
+  "title": "Agentic maintenance-aware rescheduling after unplanned downtime",
+  "organizationType": [
+   "technologyProvider"
+  ],
+  "organizationSize": "under20",
+  "contactConsent": "no",
+  "submitterRole": "Product manager",
+  "publishName": "yes",
+  "maturity": "pausedDiscontinued",
+  "outcomeClassification": "unsuccessful",
+  "regulatedProcess": "no",
+  "processType": "discrete",
+  "businessSector": [
+   "machineryEquipment"
+  ],
+  "subDomain": [
+   "productionOperations",
+   "maintenanceAssetMgmt"
+  ],
+  "isa95Level": [
+   "l3"
+  ],
+  "priorApproach": "manual",
+  "priorEffort": "fewPersonHours",
+  "analyticalGoal": [
+   "prescriptive"
+  ],
+  "aiTechnologyType": [
+   "agenticAi"
+  ],
+  "taskSpecificMlTypes": [],
+  "foundationModelTypes": [],
+  "knowledgePhysicsTypes": [],
+  "interactionModel": "humanInTheLoop",
+  "directUsers": [
+   "processAutomationEngineer",
+   "supervisor"
+  ],
+  "quantifiedBenefit": {
+   "selected": [
+    "downtime"
+   ],
+   "percent": {
+    "downtime": 12
+   }
+  },
+  "investment": "50to250k",
+  "paybackPeriod": "notAchieved",
+  "barriersToScale": [
+   "standardsInteroperability",
+   "ioVerification"
+  ],
+  "dataInteropChallenges": [
+   "accessOwnership",
+   "dataQuality"
+  ],
+  "safetyCritical": "no",
+  "severity": "",
+  "operatorTrainingRequired": "no",
+  "verificationScope": [
+   "outputVerified"
+  ],
+  "verificationMethod": [],
+  "monitoringCadence": [
+   "continuous"
+  ],
+  "monitoringScope": [
+   "modelDrift",
+   "dataDrift"
+  ],
+  "failureManagement": [],
+  "standardsUsed": [
+   "rest",
+   "isa95",
+   "uns"
+  ],
+  "gapCategories": [
+   "competency"
+  ],
+  "criticalGap": "competency",
+  "futureStandardsImpact": [
+   "interoperability",
+   "fasterDeployment"
+  ],
+  "priorityOpportunity": "conformanceTesting",
+  "roadmapPriorities": {
+   "timeframe": {
+    "fundamental": "mid",
+    "readiness": "mid",
+    "evaluation": "mid",
+    "guardrails": "mid",
+    "humanAiTeaming": "mid",
+    "taskSpecific": "na",
+    "derisking": "near",
+    "functionalSafety": "mid"
+   },
+   "notes": {}
+  },
+  "deploymentLocation": [
+   "edge",
+   "privateCloud"
+  ],
+  "trainingLocation": [
+   "factoryServer"
+  ],
+  "digitalInfrastructure": [
+   "horizontalData",
+   "verticalData"
+  ],
+  "rolloutScale": "limited",
+  "availability": "onDemand",
+  "dataSources": [
+   "processMeasurements",
+   "mes",
+   "history",
+   "documents"
+  ],
+  "dataCharacteristics": [
+   "historical",
+   "batch",
+   "partiallyLabeled"
+  ],
+  "aiFunction": [
+   "controlActuate"
+  ],
+  "aiOutput": [
+   "controlCommand",
+   "productionSchedule"
+  ],
+  "systemInteraction": [
+   "readOnly"
+  ],
+  "developmentApproach": [
+   "openSource"
+  ],
+  "digitalTwinUsed": "no",
+  "modelLifecycle": "continuousRetrain",
+  "masArchitecture": [
+   "hierarchical"
+  ],
+  "agentCapabilities": [
+   "toolCalling",
+   "negotiation",
+   "memory",
+   "plcCodeGeneration"
+  ],
+  "coordinationProtocol": [
+   "a2a",
+   "opcUa"
+  ],
+  "orchestration": "centralOrchestrator",
+  "trustFactor": "explainability",
+  "transferability": "medium",
+  "roadmapNoteRows": [
+   "evaluation",
+   "guardrails"
+  ],
+  "textFields": [
+   "summary",
+   "manufacturingTask",
+   "narrative",
+   "intendedOutcome",
+   "actualOutcome",
+   "overrideAuthority",
+   "riskMitigation",
+   "standardsShortfall",
+   "gapDetail",
+   "dataModalityVolume",
+   "latencyRequirement",
+   "openSourceTools",
+   "agentRoles",
+   "humanOversight",
+   "agentGuardrails",
+   "keyLessons",
+   "informalPractices",
+   "failureRootCause"
+  ]
+ },
+ {
+  "n": 38,
+  "title": "Humanoid robot for machine tending at a contract machining shop",
+  "organizationType": [
+   "systemIntegrator"
+  ],
+  "organizationSize": "20to100",
+  "contactConsent": "yes",
+  "submitterRole": "Integration lead",
+  "publishName": "yes",
+  "maturity": "scaling",
+  "outcomeClassification": "success",
+  "regulatedProcess": "no",
+  "processType": "discrete",
+  "businessSector": [
+   "machineryEquipment"
+  ],
+  "subDomain": [
+   "productionOperations"
+  ],
+  "isa95Level": [
+   "l1",
+   "l2"
+  ],
+  "priorApproach": "ruleBased",
+  "priorEffort": "withinPersonHour",
+  "analyticalGoal": [
+   "descriptive",
+   "predictive"
+  ],
+  "aiTechnologyType": [
+   "physicalAi"
+  ],
+  "taskSpecificMlTypes": [],
+  "foundationModelTypes": [],
+  "knowledgePhysicsTypes": [],
+  "interactionModel": "fullyAutonomous",
+  "directUsers": [
+   "processAutomationEngineer"
+  ],
+  "quantifiedBenefit": {
+   "selected": [
+    "cost"
+   ],
+   "percent": {}
+  },
+  "investment": "50to250k",
+  "paybackPeriod": "over18mo",
+  "barriersToScale": [
+   "costRoi",
+   "legacyIntegration"
+  ],
+  "dataInteropChallenges": [
+   "sharing",
+   "labeling"
+  ],
+  "safetyCritical": "no",
+  "severity": "",
+  "operatorTrainingRequired": "no",
+  "verificationScope": [
+   "databaseVerified"
+  ],
+  "verificationMethod": [
+   "abShadow"
+  ],
+  "monitoringCadence": [
+   "periodic"
+  ],
+  "monitoringScope": [
+   "dataDrift",
+   "automatedValidation"
+  ],
+  "failureManagement": [],
+  "standardsUsed": [
+   "opcUa",
+   "modbus"
+  ],
+  "gapCategories": [
+   "metricsKpis",
+   "cybersecurity",
+   "documentation"
+  ],
+  "criticalGap": "metricsKpis",
+  "futureStandardsImpact": [
+   "trust",
+   "scalability",
+   "reducedCost"
+  ],
+  "priorityOpportunity": "ontology",
+  "roadmapPriorities": {
+   "timeframe": {
+    "fundamental": "near",
+    "readiness": "mid",
+    "evaluation": "mid",
+    "guardrails": "near",
+    "humanAiTeaming": "long",
+    "taskSpecific": "mid",
+    "derisking": "long",
+    "functionalSafety": "near"
+   },
+   "notes": {}
+  },
+  "deploymentLocation": [
+   "onDevice"
+  ],
+  "trainingLocation": [
+   "edge"
+  ],
+  "digitalInfrastructure": [
+   "none"
+  ],
+  "rolloutScale": "multiSite",
+  "availability": "periodic",
+  "dataSources": [
+   "processMeasurements",
+   "documents",
+   "energy"
+  ],
+  "dataCharacteristics": [
+   "nearRealTime",
+   "batch",
+   "partiallyLabeled"
+  ],
+  "aiFunction": [
+   "detectClassify",
+   "predict",
+   "autoExecute"
+  ],
+  "aiOutput": [
+   "prediction"
+  ],
+  "systemInteraction": [
+   "controlsEquipment"
+  ],
+  "developmentApproach": [
+   "openSource",
+   "vendor"
+  ],
+  "digitalTwinUsed": "no",
+  "modelLifecycle": "vendorManaged",
+  "embodiment": [
+   "humanoid"
+  ],
+  "physicalTask": [
+   "pickPlace",
+   "inspection"
+  ],
+  "sensingModalities": [
+   "proprioception",
+   "forceTorque"
+  ],
+  "controlApproach": [
+   "vla",
+   "motionPlanning"
+  ],
+  "deriskMethod": [
+   "virtualCommissioning",
+   "oodFiltering"
+  ],
+  "humanProximity": "sharedWorkspace",
+  "functionalSafetyStandards": [
+   "iso13849"
+  ],
+  "trustFactor": "explainability",
+  "transferability": "high",
+  "rdNeeded": "maybe",
+  "gapTimeframe": "near",
+  "roadmapNoteRows": [
+   "fundamental",
+   "humanAiTeaming"
+  ],
+  "textFields": [
+   "summary",
+   "manufacturingTask",
+   "narrative",
+   "intendedOutcome",
+   "actualOutcome",
+   "overrideAuthority",
+   "riskMitigation",
+   "standardsShortfall",
+   "gapDetail",
+   "dataModalityVolume",
+   "latencyRequirement",
+   "openSourceTools",
+   "standardVersions",
+   "keyLessons",
+   "informalPractices",
+   "gapTitle",
+   "publishedStandards",
+   "inDevelopmentStandards",
+   "recommendation",
+   "currentAlternative",
+   "addressingOrganizations",
+   "rdDetail"
+  ]
+ },
+ {
+  "n": 39,
+  "title": "Spray-booth paint parameter recommendation to cut rework",
+  "organizationType": [
+   "technologyProvider"
+  ],
+  "organizationSize": "100to500",
+  "contactConsent": "yes",
+  "submitterRole": "Head of applied AI",
+  "publishName": "yes",
+  "maturity": "fullyScaled",
+  "outcomeClassification": "partialSuccess",
+  "regulatedProcess": "no",
+  "processType": "discrete",
+  "businessSector": [
+   "automotive"
+  ],
+  "subDomain": [
+   "productionOperations",
+   "qualityControl"
+  ],
+  "isa95Level": [
+   "l2"
+  ],
+  "priorApproach": "notDone",
+  "priorEffort": "longer",
+  "analyticalGoal": [
+   "prescriptive"
+  ],
+  "aiTechnologyType": [
+   "taskSpecificMl"
+  ],
+  "taskSpecificMlTypes": [
+   "gan"
+  ],
+  "foundationModelTypes": [],
+  "knowledgePhysicsTypes": [],
+  "interactionModel": "humanAiTeaming",
+  "directUsers": [
+   "qualityInspector",
+   "processAutomationEngineer",
+   "machineOperator"
+  ],
+  "quantifiedBenefit": {
+   "selected": [
+    "throughput",
+    "downtime"
+   ],
+   "percent": {
+    "throughput": 22,
+    "downtime": 17
+   }
+  },
+  "investment": "over1m",
+  "paybackPeriod": "under6mo",
+  "barriersToScale": [
+   "legacyIntegration",
+   "standardsInteroperability",
+   "modelReliability"
+  ],
+  "dataInteropChallenges": [
+   "sharing"
+  ],
+  "safetyCritical": "yes",
+  "severity": "moderate",
+  "operatorTrainingRequired": "yes",
+  "verificationScope": [
+   "none"
+  ],
+  "verificationMethod": [
+   "expertReview"
+  ],
+  "monitoringCadence": [
+   "periodic"
+  ],
+  "monitoringScope": [
+   "noFormal"
+  ],
+  "failureManagement": [
+   "unknown"
+  ],
+  "standardsUsed": [
+   "modbus",
+   "opcUa"
+  ],
+  "gapCategories": [
+   "terminology"
+  ],
+  "criticalGap": "terminology",
+  "futureStandardsImpact": [
+   "trust",
+   "interoperability"
+  ],
+  "priorityOpportunity": "conformanceTesting",
+  "roadmapPriorities": {
+   "timeframe": {
+    "fundamental": "mid",
+    "readiness": "mid",
+    "evaluation": "mid",
+    "guardrails": "mid",
+    "humanAiTeaming": "near",
+    "taskSpecific": "near",
+    "derisking": "mid",
+    "functionalSafety": "mid"
+   },
+   "notes": {}
+  },
+  "deploymentLocation": [
+   "fog"
+  ],
+  "trainingLocation": [
+   "privateCloud"
+  ],
+  "digitalInfrastructure": [
+   "horizontalData",
+   "verticalData"
+  ],
+  "rolloutScale": "multiSite",
+  "availability": "productionHours",
+  "dataSources": [
+   "energy",
+   "mes",
+   "machineStatus",
+   "history"
+  ],
+  "dataCharacteristics": [
+   "historical",
+   "partiallyLabeled"
+  ],
+  "aiFunction": [
+   "schedulePlan"
+  ],
+  "aiOutput": [
+   "dashboard",
+   "prediction"
+  ],
+  "systemInteraction": [
+   "recommendsToHumans"
+  ],
+  "developmentApproach": [
+   "openSource",
+   "coDeveloped"
+  ],
+  "digitalTwinUsed": "no",
+  "modelLifecycle": "vendorManaged",
+  "trustFactor": "safetyAssurances",
+  "transferability": "medium",
+  "roadmapNoteRows": [
+   "readiness",
+   "taskSpecific"
+  ],
+  "textFields": [
+   "summary",
+   "manufacturingTask",
+   "narrative",
+   "intendedOutcome",
+   "actualOutcome",
+   "overrideAuthority",
+   "riskMitigation",
+   "standardsShortfall",
+   "gapDetail",
+   "dataModalityVolume",
+   "latencyRequirement",
+   "trainingBasis",
+   "openSourceTools",
+   "keyLessons",
+   "informalPractices",
+   "failureRootCause"
+  ]
+ },
+ {
+  "n": 40,
+  "title": "Brewing fermentation end-point prediction",
+  "organizationType": [
+   "manufacturer"
+  ],
+  "organizationSize": "100to500",
+  "contactConsent": "no",
+  "submitterRole": "Process engineer",
+  "publishName": "yes",
+  "maturity": "fullyScaled",
+  "outcomeClassification": "success",
+  "regulatedProcess": "yes",
+  "processType": "batch",
+  "businessSector": [
+   "foodBeverage"
+  ],
+  "subDomain": [
+   "productionOperations"
+  ],
+  "isa95Level": [
+   "l2",
+   "l3"
+  ],
+  "priorApproach": "ruleBased",
+  "priorEffort": "fewPersonDays",
+  "analyticalGoal": [
+   "predictive"
+  ],
+  "aiTechnologyType": [
+   "taskSpecificMl"
+  ],
+  "taskSpecificMlTypes": [
+   "Gradient boosting"
+  ],
+  "foundationModelTypes": [],
+  "knowledgePhysicsTypes": [],
+  "interactionModel": "humanInTheLoop",
+  "directUsers": [
+   "machineOperator",
+   "itSpecialist",
+   "qualityInspector"
+  ],
+  "quantifiedBenefit": {
+   "selected": [
+    "downtime"
+   ],
+   "percent": {
+    "downtime": 22
+   }
+  },
+  "investment": "250kTo1m",
+  "paybackPeriod": "over18mo",
+  "barriersToScale": [
+   "organizational",
+   "standardsInteroperability",
+   "dataAvailability"
+  ],
+  "dataInteropChallenges": [
+   "labeling"
+  ],
+  "safetyCritical": "no",
+  "severity": "",
+  "operatorTrainingRequired": "yes",
+  "verificationScope": [
+   "wholeSystem"
+  ],
+  "verificationMethod": [
+   "fieldTrial",
+   "abShadow"
+  ],
+  "monitoringCadence": [
+   "continuous"
+  ],
+  "monitoringScope": [
+   "humanReview"
+  ],
+  "failureManagement": [],
+  "standardsUsed": [
+   "isa95",
+   "opcUa",
+   "mqtt"
+  ],
+  "gapCategories": [
+   "competency"
+  ],
+  "criticalGap": "competency",
+  "futureStandardsImpact": [
+   "trust",
+   "regulatoryApproval"
+  ],
+  "priorityOpportunity": "dataModel",
+  "roadmapPriorities": {
+   "timeframe": {
+    "fundamental": "mid",
+    "readiness": "near",
+    "evaluation": "mid",
+    "guardrails": "near",
+    "humanAiTeaming": "near",
+    "taskSpecific": "mid",
+    "derisking": "long",
+    "functionalSafety": "near"
+   },
+   "notes": {}
+  },
+  "deploymentLocation": [
+   "hybrid",
+   "edge"
+  ],
+  "trainingLocation": [
+   "privateCloud"
+  ],
+  "digitalInfrastructure": [
+   "digitalThread",
+   "knowledgeGraph"
+  ],
+  "rolloutScale": "multiSite",
+  "availability": "onDemand",
+  "dataSources": [
+   "energy",
+   "history",
+   "operatorInput"
+  ],
+  "dataCharacteristics": [
+   "realTime",
+   "labeled"
+  ],
+  "aiFunction": [
+   "predict"
+  ],
+  "aiOutput": [
+   "dashboard"
+  ],
+  "systemInteraction": [
+   "recommendsToHumans"
+  ],
+  "developmentApproach": [
+   "coDeveloped"
+  ],
+  "digitalTwinUsed": "no",
+  "modelLifecycle": "fixed",
+  "trustFactor": "roi",
+  "transferability": "low",
+  "roadmapNoteRows": [
+   "taskSpecific"
+  ],
+  "textFields": [
+   "summary",
+   "manufacturingTask",
+   "narrative",
+   "intendedOutcome",
+   "actualOutcome",
+   "overrideAuthority",
+   "riskMitigation",
+   "standardsShortfall",
+   "gapDetail",
+   "dataModalityVolume",
+   "latencyRequirement",
+   "regulatoryFramework",
+   "trainingBasis",
+   "openSourceTools",
+   "keyLessons",
+   "informalPractices"
+  ]
+ },
+ {
+  "n": 41,
+  "title": "Vision weld defect detection on automotive body-shop lines",
+  "organizationType": [
+   "researchAcademia"
+  ],
+  "organizationSize": "100to500",
+  "contactConsent": "yes",
+  "submitterRole": "Postdoctoral researcher",
+  "publishName": "yes",
+  "maturity": "scaling",
+  "outcomeClassification": "success",
+  "regulatedProcess": "no",
+  "processType": "discrete",
+  "businessSector": [
+   "automotive"
+  ],
+  "subDomain": [
+   "qualityControl"
+  ],
+  "isa95Level": [
+   "l1",
+   "l2"
+  ],
+  "priorApproach": "ruleBased",
+  "priorEffort": "fewPersonHours",
+  "analyticalGoal": [
+   "predictive"
+  ],
+  "aiTechnologyType": [
+   "taskSpecificMl"
+  ],
+  "taskSpecificMlTypes": [
+   "cnn"
+  ],
+  "foundationModelTypes": [],
+  "knowledgePhysicsTypes": [],
+  "interactionModel": "fullyAutonomous",
+  "directUsers": [
+   "qualityInspector",
+   "cLevel"
+  ],
+  "quantifiedBenefit": {
+   "selected": [
+    "quality"
+   ],
+   "percent": {
+    "quality": 15
+   }
+  },
+  "investment": "250kTo1m",
+  "paybackPeriod": "over18mo",
+  "barriersToScale": [
+   "legacyIntegration",
+   "regulatory",
+   "costRoi"
+  ],
+  "dataInteropChallenges": [
+   "labeling",
+   "contextualization"
+  ],
+  "safetyCritical": "no",
+  "severity": "",
+  "operatorTrainingRequired": "no",
+  "verificationScope": [
+   "none"
+  ],
+  "verificationMethod": [
+   "digitalTwinSim",
+   "benchmark"
+  ],
+  "monitoringCadence": [
+   "continuous"
+  ],
+  "monitoringScope": [
+   "modelDrift"
+  ],
+  "failureManagement": [
+   "continuesNormally",
+   "mustStop"
+  ],
+  "standardsUsed": [
+   "profinet"
+  ],
+  "gapCategories": [
+   "workforce",
+   "conformity"
+  ],
+  "criticalGap": "workforce",
+  "futureStandardsImpact": [
+   "scalability",
+   "interoperability"
+  ],
+  "priorityOpportunity": "conformanceTesting",
+  "roadmapPriorities": {
+   "timeframe": {
+    "fundamental": "na",
+    "readiness": "long",
+    "evaluation": "near",
+    "guardrails": "na",
+    "humanAiTeaming": "mid",
+    "taskSpecific": "na",
+    "derisking": "mid",
+    "functionalSafety": "long"
+   },
+   "notes": {}
+  },
+  "deploymentLocation": [
+   "edge",
+   "onDevice"
+  ],
+  "trainingLocation": [
+   "factoryServer"
+  ],
+  "digitalInfrastructure": [
+   "digitalThread",
+   "horizontalData"
+  ],
+  "rolloutScale": "multiSite",
+  "availability": "continuous",
+  "dataSources": [
+   "processMeasurements",
+   "documents",
+   "operatorInput",
+   "history"
+  ],
+  "dataCharacteristics": [
+   "realTime",
+   "historical",
+   "partiallyLabeled"
+  ],
+  "aiFunction": [
+   "forecast",
+   "autoExecute"
+  ],
+  "aiOutput": [
+   "prediction",
+   "recommendedAction"
+  ],
+  "systemInteraction": [
+   "readOnly"
+  ],
+  "developmentApproach": [
+   "coDeveloped"
+  ],
+  "digitalTwinUsed": "no",
+  "modelLifecycle": "manual",
+  "trustFactor": "roi",
+  "transferability": "low",
+  "rdNeeded": "maybe",
+  "gapTimeframe": "near",
+  "roadmapNoteRows": [],
+  "textFields": [
+   "summary",
+   "manufacturingTask",
+   "narrative",
+   "intendedOutcome",
+   "actualOutcome",
+   "overrideAuthority",
+   "riskMitigation",
+   "standardsShortfall",
+   "gapDetail",
+   "dataModalityVolume",
+   "latencyRequirement",
+   "openSourceTools",
+   "keyLessons",
+   "informalPractices",
+   "gapTitle",
+   "publishedStandards",
+   "inDevelopmentStandards",
+   "recommendation",
+   "currentAlternative",
+   "addressingOrganizations",
+   "rdDetail"
+  ]
+ },
+ {
+  "n": 42,
+  "title": "Wafer-map defect pattern classification with unknown-class routing",
+  "organizationType": [
+   "manufacturer"
+  ],
+  "organizationSize": "20to100",
+  "contactConsent": "yes",
+  "submitterRole": "Quality engineer",
+  "publishName": "yes",
+  "maturity": "pilotPoc",
+  "outcomeClassification": "success",
+  "regulatedProcess": "no",
+  "processType": "discrete",
+  "businessSector": [
+   "semiconductor"
+  ],
+  "subDomain": [
+   "qualityControl"
+  ],
+  "isa95Level": [
+   "l3"
+  ],
+  "priorApproach": "ruleBased",
+  "priorEffort": "fewPersonHours",
+  "analyticalGoal": [
+   "prescriptive"
+  ],
+  "aiTechnologyType": [
+   "taskSpecificMl"
+  ],
+  "taskSpecificMlTypes": [
+   "cnn",
+   "reinforcementLearning"
+  ],
+  "foundationModelTypes": [],
+  "knowledgePhysicsTypes": [],
+  "interactionModel": "humanOnTheLoop",
+  "directUsers": [
+   "processAutomationEngineer",
+   "supplyChainPlanner"
+  ],
+  "quantifiedBenefit": {
+   "selected": [
+    "quality",
+    "cost",
+    "scrap"
+   ],
+   "percent": {
+    "cost": 35,
+    "scrap": 22
+   }
+  },
+  "investment": "50to250k",
+  "paybackPeriod": "unknown",
+  "barriersToScale": [
+   "legacyIntegration",
+   "standardsInteroperability",
+   "lackOfTrust"
+  ],
+  "dataInteropChallenges": [
+   "accessOwnership",
+   "contextualization"
+  ],
+  "safetyCritical": "yes",
+  "severity": "severe",
+  "operatorTrainingRequired": "yes",
+  "verificationScope": [
+   "outputVerified",
+   "wholeSystem"
+  ],
+  "verificationMethod": [
+   "heldOut"
+  ],
+  "monitoringCadence": [
+   "periodic"
+  ],
+  "monitoringScope": [
+   "dataDrift"
+  ],
+  "failureManagement": [],
+  "standardsUsed": [
+   "iso23894",
+   "isa95",
+   "iso42001",
+   "packml"
+  ],
+  "gapCategories": [
+   "safetyRisk",
+   "testMethods"
+  ],
+  "criticalGap": "testMethods",
+  "futureStandardsImpact": [
+   "scalability",
+   "trust",
+   "interoperability"
+  ],
+  "priorityOpportunity": "interopApi",
+  "roadmapPriorities": {
+   "timeframe": {
+    "fundamental": "mid",
+    "readiness": "mid",
+    "evaluation": "near",
+    "guardrails": "mid",
+    "humanAiTeaming": "near",
+    "taskSpecific": "near",
+    "derisking": "long",
+    "functionalSafety": "mid"
+   },
+   "notes": {}
+  },
+  "deploymentLocation": [
+   "edge",
+   "privateCloud"
+  ],
+  "trainingLocation": [
+   "privateCloud"
+  ],
+  "digitalInfrastructure": [
+   "horizontalData",
+   "verticalData"
+  ],
+  "rolloutScale": "limited",
+  "availability": "productionHours",
+  "dataSources": [
+   "processMeasurements",
+   "documents"
+  ],
+  "dataCharacteristics": [
+   "realTime",
+   "partiallyLabeled"
+  ],
+  "aiFunction": [
+   "optimize"
+  ],
+  "aiOutput": [
+   "alert",
+   "dashboard"
+  ],
+  "systemInteraction": [
+   "sendsCommands"
+  ],
+  "developmentApproach": [
+   "openSource"
+  ],
+  "digitalTwinUsed": "no",
+  "modelLifecycle": "periodicRetrain",
+  "trustFactor": "traceability",
+  "transferability": "high",
+  "roadmapNoteRows": [],
+  "textFields": [
+   "summary",
+   "manufacturingTask",
+   "narrative",
+   "intendedOutcome",
+   "actualOutcome",
+   "overrideAuthority",
+   "riskMitigation",
+   "standardsShortfall",
+   "gapDetail",
+   "dataModalityVolume",
+   "latencyRequirement",
+   "trainingBasis",
+   "openSourceTools",
+   "standardVersions",
+   "keyLessons",
+   "informalPractices"
+  ]
+ },
+ {
+  "n": 43,
+  "title": "VLM-assisted root-cause narratives for cosmetic defects on consumer electronics",
+  "organizationType": [
+   "technologyProvider"
+  ],
+  "organizationSize": "500plus",
+  "contactConsent": "no",
+  "submitterRole": "Solutions architect",
+  "publishName": "yes",
+  "maturity": "scaling",
+  "outcomeClassification": "partialSuccess",
+  "regulatedProcess": "yes",
+  "processType": "discrete",
+  "businessSector": [
+   "consumerGoods",
+   "Electronics"
+  ],
+  "subDomain": [
+   "qualityControl"
+  ],
+  "isa95Level": [
+   "l3"
+  ],
+  "priorApproach": "notDone",
+  "priorEffort": "withinPersonHour",
+  "analyticalGoal": [
+   "diagnostic",
+   "descriptive"
+  ],
+  "aiTechnologyType": [
+   "foundationModel"
+  ],
+  "taskSpecificMlTypes": [],
+  "foundationModelTypes": [
+   "vlm"
+  ],
+  "knowledgePhysicsTypes": [],
+  "interactionModel": "humanAiTeaming",
+  "directUsers": [
+   "processAutomationEngineer"
+  ],
+  "quantifiedBenefit": {
+   "selected": [
+    "cost"
+   ],
+   "percent": {
+    "cost": 45
+   }
+  },
+  "investment": "50to250k",
+  "paybackPeriod": "unknown",
+  "barriersToScale": [
+   "ioVerification",
+   "safetyAssurance",
+   "modelReliability"
+  ],
+  "dataInteropChallenges": [],
+  "safetyCritical": "no",
+  "severity": "",
+  "operatorTrainingRequired": "no",
+  "verificationScope": [
+   "outputVerified"
+  ],
+  "verificationMethod": [],
+  "monitoringCadence": [
+   "periodic"
+  ],
+  "monitoringScope": [
+   "modelDrift"
+  ],
+  "failureManagement": [
+   "humanTakesOver"
+  ],
+  "standardsUsed": [
+   "mqtt"
+  ],
+  "gapCategories": [
+   "documentation",
+   "testMethods",
+   "conformity"
+  ],
+  "criticalGap": "testMethods",
+  "futureStandardsImpact": [
+   "regulatoryApproval"
+  ],
+  "priorityOpportunity": "conformanceTesting",
+  "roadmapPriorities": {
+   "timeframe": {
+    "fundamental": "mid",
+    "readiness": "long",
+    "evaluation": "na",
+    "guardrails": "na",
+    "humanAiTeaming": "na",
+    "taskSpecific": "near",
+    "derisking": "mid",
+    "functionalSafety": "mid"
+   },
+   "notes": {}
+  },
+  "deploymentLocation": [
+   "fog"
+  ],
+  "trainingLocation": [
+   "privateCloud"
+  ],
+  "digitalInfrastructure": [
+   "knowledgeGraph"
+  ],
+  "rolloutScale": "site",
+  "availability": "continuous",
+  "dataSources": [
+   "quality",
+   "mes",
+   "documents"
+  ],
+  "dataCharacteristics": [
+   "nearRealTime",
+   "partiallyLabeled"
+  ],
+  "aiFunction": [
+   "detectClassify",
+   "monitor",
+   "generate"
+  ],
+  "aiOutput": [
+   "prediction",
+   "generatedText"
+  ],
+  "systemInteraction": [
+   "bidirectional"
+  ],
+  "developmentApproach": [
+   "vendor"
+  ],
+  "digitalTwinUsed": "yes",
+  "modelLifecycle": "unknown",
+  "trustFactor": "accuracy",
+  "transferability": "high",
+  "rdNeeded": "yes",
+  "gapTimeframe": "long",
+  "roadmapNoteRows": [
+   "fundamental"
+  ],
+  "textFields": [
+   "summary",
+   "manufacturingTask",
+   "narrative",
+   "intendedOutcome",
+   "actualOutcome",
+   "overrideAuthority",
+   "riskMitigation",
+   "standardsShortfall",
+   "gapDetail",
+   "dataModalityVolume",
+   "latencyRequirement",
+   "regulatoryFramework",
+   "digitalTwinDescription",
+   "foundationModelUsed",
+   "openSourceTools",
+   "standardVersions",
+   "keyLessons",
+   "informalPractices",
+   "failureRootCause",
+   "gapTitle",
+   "publishedStandards",
+   "inDevelopmentStandards",
+   "recommendation",
+   "currentAlternative",
+   "addressingOrganizations",
+   "rdDetail"
+  ]
+ },
+ {
+  "n": 44,
+  "title": "In-situ photodiode melt-pool defect detection for laser powder bed fusion",
+  "organizationType": [
+   "tradeAssociationSdo"
+  ],
+  "organizationSize": "500plus",
+  "contactConsent": "yes",
+  "submitterRole": "Standards program manager",
+  "publishName": "yes",
+  "maturity": "pilotPoc",
+  "outcomeClassification": "tooEarly",
+  "regulatedProcess": "yes",
+  "processType": "additive",
+  "businessSector": [
+   "aerospace"
+  ],
+  "subDomain": [
+   "qualityControl"
+  ],
+  "isa95Level": [
+   "l1",
+   "l2"
+  ],
+  "priorApproach": "manual",
+  "priorEffort": "na",
+  "analyticalGoal": [
+   "descriptive"
+  ],
+  "aiTechnologyType": [
+   "taskSpecificMl"
+  ],
+  "taskSpecificMlTypes": [
+   "cnn"
+  ],
+  "foundationModelTypes": [],
+  "knowledgePhysicsTypes": [],
+  "interactionModel": "fullyAutonomous",
+  "directUsers": [
+   "maintenanceTechnician",
+   "qualityInspector"
+  ],
+  "quantifiedBenefit": {
+   "selected": [
+    "notYetMeasured"
+   ],
+   "percent": {}
+  },
+  "investment": "50to250k",
+  "paybackPeriod": "unknown",
+  "barriersToScale": [
+   "standardsInteroperability"
+  ],
+  "dataInteropChallenges": [
+   "vocabulary"
+  ],
+  "safetyCritical": "yes",
+  "severity": "moderate",
+  "operatorTrainingRequired": "yes",
+  "verificationScope": [
+   "outputVerified"
+  ],
+  "verificationMethod": [
+   "expertReview",
+   "benchmark"
+  ],
+  "monitoringCadence": [
+   "periodic"
+  ],
+  "monitoringScope": [
+   "modelDrift",
+   "accuracy"
+  ],
+  "failureManagement": [
+   "humanTakesOver",
+   "continuesNormally"
+  ],
+  "standardsUsed": [
+   "modbus"
+  ],
+  "gapCategories": [
+   "workforce"
+  ],
+  "criticalGap": "workforce",
+  "futureStandardsImpact": [
+   "fasterDeployment"
+  ],
+  "priorityOpportunity": "interopApi",
+  "roadmapPriorities": {
+   "timeframe": {
+    "fundamental": "long",
+    "readiness": "mid",
+    "evaluation": "near",
+    "guardrails": "na",
+    "humanAiTeaming": "mid",
+    "taskSpecific": "long",
+    "derisking": "mid",
+    "functionalSafety": "mid"
+   },
+   "notes": {}
+  },
+  "deploymentLocation": [
+   "onDevice",
+   "factoryServer"
+  ],
+  "trainingLocation": [
+   "factoryServer"
+  ],
+  "digitalInfrastructure": [
+   "verticalData"
+  ],
+  "rolloutScale": "limited",
+  "availability": "onDemand",
+  "dataSources": [
+   "energy",
+   "mes"
+  ],
+  "dataCharacteristics": [
+   "realTime",
+   "partiallyLabeled"
+  ],
+  "aiFunction": [
+   "detectClassify",
+   "autoExecute"
+  ],
+  "aiOutput": [
+   "setpoint"
+  ],
+  "systemInteraction": [
+   "readOnly"
+  ],
+  "developmentApproach": [
+   "coDeveloped",
+   "vendor"
+  ],
+  "digitalTwinUsed": "no",
+  "modelLifecycle": "periodicRetrain",
+  "trustFactor": "explainability",
+  "transferability": "high",
+  "rdNeeded": "maybe",
+  "gapTimeframe": "mid",
+  "roadmapNoteRows": [
+   "taskSpecific",
+   "derisking"
+  ],
+  "textFields": [
+   "summary",
+   "manufacturingTask",
+   "narrative",
+   "intendedOutcome",
+   "actualOutcome",
+   "overrideAuthority",
+   "riskMitigation",
+   "standardsShortfall",
+   "gapDetail",
+   "dataModalityVolume",
+   "latencyRequirement",
+   "regulatoryFramework",
+   "trainingBasis",
+   "openSourceTools",
+   "keyLessons",
+   "informalPractices",
+   "gapTitle",
+   "publishedStandards",
+   "inDevelopmentStandards",
+   "recommendation",
+   "currentAlternative",
+   "addressingOrganizations",
+   "rdDetail"
+  ]
+ },
+ {
+  "n": 45,
+  "title": "AI-assisted X-ray inspection of castings for porosity",
+  "organizationType": [
+   "manufacturer"
+  ],
+  "organizationSize": "500plus",
+  "contactConsent": "yes",
+  "submitterRole": "Quality engineer",
+  "publishName": "yes",
+  "maturity": "pilotPoc",
+  "outcomeClassification": "partialSuccess",
+  "regulatedProcess": "no",
+  "processType": "discrete",
+  "businessSector": [
+   "automotive"
+  ],
+  "subDomain": [
+   "qualityControl"
+  ],
+  "isa95Level": [
+   "l2"
+  ],
+  "priorApproach": "manual",
+  "priorEffort": "fewPersonHours",
+  "analyticalGoal": [
+   "predictive",
+   "descriptive"
+  ],
+  "aiTechnologyType": [
+   "taskSpecificMl"
+  ],
+  "taskSpecificMlTypes": [
+   "cnn"
+  ],
+  "foundationModelTypes": [],
+  "knowledgePhysicsTypes": [],
+  "interactionModel": "humanOnTheLoop",
+  "directUsers": [
+   "supplyChainPlanner"
+  ],
+  "quantifiedBenefit": {
+   "selected": [
+    "quality",
+    "scrap"
+   ],
+   "percent": {
+    "quality": 9,
+    "scrap": 4
+   }
+  },
+  "investment": "under50k",
+  "paybackPeriod": "6to18mo",
+  "barriersToScale": [
+   "modelReliability",
+   "legacyIntegration",
+   "costRoi"
+  ],
+  "dataInteropChallenges": [
+   "multiVendor",
+   "sharing"
+  ],
+  "safetyCritical": "no",
+  "severity": "",
+  "operatorTrainingRequired": "no",
+  "verificationScope": [
+   "databaseVerified",
+   "wholeSystem"
+  ],
+  "verificationMethod": [
+   "noneAdHoc"
+  ],
+  "monitoringCadence": [
+   "periodic"
+  ],
+  "monitoringScope": [
+   "humanReview"
+  ],
+  "failureManagement": [],
+  "standardsUsed": [
+   "sparkplug",
+   "ethernetIp",
+   "modbus"
+  ],
+  "gapCategories": [
+   "documentation"
+  ],
+  "criticalGap": "documentation",
+  "futureStandardsImpact": [
+   "fasterDeployment",
+   "regulatoryApproval"
+  ],
+  "priorityOpportunity": "ontology",
+  "roadmapPriorities": {
+   "timeframe": {
+    "fundamental": "mid",
+    "readiness": "na",
+    "evaluation": "near",
+    "guardrails": "mid",
+    "humanAiTeaming": "near",
+    "taskSpecific": "near",
+    "derisking": "na",
+    "functionalSafety": "near"
+   },
+   "notes": {}
+  },
+  "deploymentLocation": [
+   "hybrid",
+   "privateCloud"
+  ],
+  "trainingLocation": [
+   "unknown"
+  ],
+  "digitalInfrastructure": [
+   "none"
+  ],
+  "rolloutScale": "limited",
+  "availability": "periodic",
+  "dataSources": [
+   "mes",
+   "documents",
+   "processMeasurements"
+  ],
+  "dataCharacteristics": [
+   "historical",
+   "labeled"
+  ],
+  "aiFunction": [
+   "forecast",
+   "detectClassify"
+  ],
+  "aiOutput": [
+   "prediction",
+   "recommendedAction"
+  ],
+  "systemInteraction": [
+   "readOnly"
+  ],
+  "developmentApproach": [
+   "inHouse",
+   "vendor"
+  ],
+  "digitalTwinUsed": "no",
+  "modelLifecycle": "periodicRetrain",
+  "trustFactor": "explainability",
+  "transferability": "low",
+  "roadmapNoteRows": [
+   "taskSpecific"
+  ],
+  "textFields": [
+   "summary",
+   "manufacturingTask",
+   "narrative",
+   "intendedOutcome",
+   "actualOutcome",
+   "overrideAuthority",
+   "riskMitigation",
+   "standardsShortfall",
+   "gapDetail",
+   "dataModalityVolume",
+   "latencyRequirement",
+   "keyLessons",
+   "informalPractices",
+   "failureRootCause"
+  ]
+ },
+ {
+  "n": 46,
+  "title": "Composite layup gap and overlap detection on automated fiber placement heads",
+  "organizationType": [
+   "publicPrivatePartnership"
+  ],
+  "organizationSize": "500plus",
+  "contactConsent": "yes",
+  "submitterRole": "Program lead",
+  "publishName": "yes",
+  "maturity": "scaling",
+  "outcomeClassification": "success",
+  "regulatedProcess": "yes",
+  "processType": "batch",
+  "businessSector": [
+   "aerospace",
+   "defense"
+  ],
+  "subDomain": [
+   "qualityControl"
+  ],
+  "isa95Level": [
+   "l1",
+   "l2"
+  ],
+  "priorApproach": "manual",
+  "priorEffort": "fewPersonDays",
+  "analyticalGoal": [
+   "descriptive"
+  ],
+  "aiTechnologyType": [
+   "taskSpecificMl"
+  ],
+  "taskSpecificMlTypes": [
+   "regression"
+  ],
+  "foundationModelTypes": [],
+  "knowledgePhysicsTypes": [],
+  "interactionModel": "humanOnTheLoop",
+  "directUsers": [
+   "cLevel",
+   "qualityInspector"
+  ],
+  "quantifiedBenefit": {
+   "selected": [
+    "quality",
+    "scrap"
+   ],
+   "percent": {
+    "quality": 35
+   }
+  },
+  "investment": "250kTo1m",
+  "paybackPeriod": "6to18mo",
+  "barriersToScale": [
+   "costRoi",
+   "dataAvailability"
+  ],
+  "dataInteropChallenges": [
+   "labeling",
+   "vocabulary"
+  ],
+  "safetyCritical": "yes",
+  "severity": "severe",
+  "operatorTrainingRequired": "yes",
+  "verificationScope": [
+   "databaseVerified"
+  ],
+  "verificationMethod": [
+   "expertReview",
+   "fieldTrial"
+  ],
+  "monitoringCadence": [
+   "periodic"
+  ],
+  "monitoringScope": [
+   "accuracy"
+  ],
+  "failureManagement": [
+   "continuesNormally",
+   "humanTakesOver"
+  ],
+  "standardsUsed": [
+   "modbus",
+   "profinet"
+  ],
+  "gapCategories": [
+   "dataFormats",
+   "metricsKpis"
+  ],
+  "criticalGap": "metricsKpis",
+  "futureStandardsImpact": [
+   "fasterDeployment",
+   "trust"
+  ],
+  "priorityOpportunity": "implementationGuide",
+  "roadmapPriorities": {
+   "timeframe": {
+    "fundamental": "long",
+    "readiness": "mid",
+    "evaluation": "near",
+    "guardrails": "mid",
+    "humanAiTeaming": "near",
+    "taskSpecific": "mid",
+    "derisking": "mid",
+    "functionalSafety": "near"
+   },
+   "notes": {}
+  },
+  "deploymentLocation": [
+   "edge"
+  ],
+  "trainingLocation": [
+   "privateCloud"
+  ],
+  "digitalInfrastructure": [
+   "none"
+  ],
+  "rolloutScale": "multiSite",
+  "availability": "periodic",
+  "dataSources": [
+   "history",
+   "energy",
+   "vision"
+  ],
+  "dataCharacteristics": [
+   "batch",
+   "partiallyLabeled"
+  ],
+  "aiFunction": [
+   "monitor"
+  ],
+  "aiOutput": [
+   "dashboard"
+  ],
+  "systemInteraction": [
+   "recommendsToHumans"
+  ],
+  "developmentApproach": [
+   "vendor",
+   "coDeveloped"
+  ],
+  "digitalTwinUsed": "no",
+  "modelLifecycle": "continuousRetrain",
+  "trustFactor": "accuracy",
+  "transferability": "high",
+  "roadmapNoteRows": [
+   "guardrails"
+  ],
+  "textFields": [
+   "summary",
+   "manufacturingTask",
+   "narrative",
+   "intendedOutcome",
+   "actualOutcome",
+   "overrideAuthority",
+   "riskMitigation",
+   "standardsShortfall",
+   "gapDetail",
+   "dataModalityVolume",
+   "latencyRequirement",
+   "regulatoryFramework",
+   "trainingBasis",
+   "openSourceTools",
+   "standardVersions",
+   "keyLessons",
+   "informalPractices"
+  ]
+ },
+ {
+  "n": 47,
+  "title": "Deep-learning visual inspection of Class III implant surfaces",
+  "organizationType": [
+   "researchAcademia"
+  ],
+  "organizationSize": "na",
+  "contactConsent": "yes",
+  "submitterRole": "PhD candidate",
+  "publishName": "yes",
+  "maturity": "scaling",
+  "outcomeClassification": "success",
+  "regulatedProcess": "yes",
+  "processType": "discrete",
+  "businessSector": [
+   "medicalDevices"
+  ],
+  "subDomain": [
+   "qualityControl",
+   "complianceCertificationAudit"
+  ],
+  "isa95Level": [
+   "l2",
+   "l3"
+  ],
+  "priorApproach": "manual",
+  "priorEffort": "fewPersonHours",
+  "analyticalGoal": [
+   "prescriptive"
+  ],
+  "aiTechnologyType": [
+   "taskSpecificMl"
+  ],
+  "taskSpecificMlTypes": [
+   "cnn"
+  ],
+  "foundationModelTypes": [],
+  "knowledgePhysicsTypes": [],
+  "interactionModel": "humanOnTheLoop",
+  "directUsers": [
+   "qualityInspector",
+   "processAutomationEngineer",
+   "cLevel"
+  ],
+  "quantifiedBenefit": {
+   "selected": [
+    "quality"
+   ],
+   "percent": {
+    "quality": 9
+   }
+  },
+  "investment": "over1m",
+  "paybackPeriod": "6to18mo",
+  "barriersToScale": [
+   "legacyIntegration",
+   "regulatory"
+  ],
+  "dataInteropChallenges": [
+   "contextualization"
+  ],
+  "safetyCritical": "yes",
+  "severity": "moderate",
+  "operatorTrainingRequired": "yes",
+  "verificationScope": [
+   "inputVerified",
+   "wholeSystem"
+  ],
+  "verificationMethod": [
+   "expertReview",
+   "abShadow"
+  ],
+  "monitoringCadence": [
+   "adHoc"
+  ],
+  "monitoringScope": [],
+  "failureManagement": [
+   "continuesNormally"
+  ],
+  "standardsUsed": [
+   "packml"
+  ],
+  "gapCategories": [
+   "testMethods",
+   "terminology"
+  ],
+  "criticalGap": "testMethods",
+  "futureStandardsImpact": [
+   "interoperability"
+  ],
+  "priorityOpportunity": "implementationGuide",
+  "roadmapPriorities": {
+   "timeframe": {
+    "fundamental": "mid",
+    "readiness": "long",
+    "evaluation": "near",
+    "guardrails": "long",
+    "humanAiTeaming": "near",
+    "taskSpecific": "near",
+    "derisking": "mid",
+    "functionalSafety": "near"
+   },
+   "notes": {}
+  },
+  "deploymentLocation": [
+   "privateCloud"
+  ],
+  "trainingLocation": [
+   "factoryServer"
+  ],
+  "digitalInfrastructure": [
+   "horizontalData"
+  ],
+  "rolloutScale": "multiSite",
+  "availability": "continuous",
+  "dataSources": [
+   "vision",
+   "documents"
+  ],
+  "dataCharacteristics": [
+   "historical",
+   "labeled"
+  ],
+  "aiFunction": [
+   "controlActuate"
+  ],
+  "aiOutput": [
+   "alert"
+  ],
+  "systemInteraction": [
+   "sendsCommands"
+  ],
+  "developmentApproach": [
+   "inHouse",
+   "vendor"
+  ],
+  "digitalTwinUsed": "no",
+  "modelLifecycle": "periodicRetrain",
+  "trustFactor": "roi",
+  "transferability": "high",
+  "rdNeeded": "maybe",
+  "gapTimeframe": "mid",
+  "roadmapNoteRows": [
+   "functionalSafety"
+  ],
+  "textFields": [
+   "summary",
+   "manufacturingTask",
+   "narrative",
+   "intendedOutcome",
+   "actualOutcome",
+   "overrideAuthority",
+   "riskMitigation",
+   "standardsShortfall",
+   "gapDetail",
+   "dataModalityVolume",
+   "latencyRequirement",
+   "regulatoryFramework",
+   "trainingBasis",
+   "openSourceTools",
+   "keyLessons",
+   "informalPractices",
+   "gapTitle",
+   "publishedStandards",
+   "inDevelopmentStandards",
+   "recommendation",
+   "currentAlternative",
+   "addressingOrganizations",
+   "rdDetail"
+  ]
+ },
+ {
+  "n": 48,
+  "title": "Acoustic end-of-line test classification for electric motors",
+  "organizationType": [
+   "manufacturer"
+  ],
+  "organizationSize": "500plus",
+  "contactConsent": "yes",
+  "submitterRole": "Digital transformation lead",
+  "publishName": "yes",
+  "maturity": "fullyScaled",
+  "outcomeClassification": "success",
+  "regulatedProcess": "no",
+  "processType": "discrete",
+  "businessSector": [
+   "automotive"
+  ],
+  "subDomain": [
+   "qualityControl"
+  ],
+  "isa95Level": [
+   "l2"
+  ],
+  "priorApproach": "ruleBased",
+  "priorEffort": "fewPersonHours",
+  "analyticalGoal": [
+   "diagnostic"
+  ],
+  "aiTechnologyType": [
+   "taskSpecificMl"
+  ],
+  "taskSpecificMlTypes": [
+   "clustering",
+   "LSTM / sequence model"
+  ],
+  "foundationModelTypes": [],
+  "knowledgePhysicsTypes": [],
+  "interactionModel": "humanAiTeaming",
+  "directUsers": [
+   "machineOperator",
+   "qualityInspector",
+   "dataScientist"
+  ],
+  "quantifiedBenefit": {
+   "selected": [
+    "scrap",
+    "quality"
+   ],
+   "percent": {
+    "scrap": 14
+   }
+  },
+  "investment": "250kTo1m",
+  "paybackPeriod": "under6mo",
+  "barriersToScale": [
+   "legacyIntegration",
+   "standardsInteroperability"
+  ],
+  "dataInteropChallenges": [
+   "accessOwnership"
+  ],
+  "safetyCritical": "no",
+  "severity": "",
+  "operatorTrainingRequired": "no",
+  "verificationScope": [
+   "outputVerified",
+   "inputVerified"
+  ],
+  "verificationMethod": [],
+  "monitoringCadence": [
+   "adHoc"
+  ],
+  "monitoringScope": [
+   "accuracy"
+  ],
+  "failureManagement": [
+   "fallbackRules"
+  ],
+  "standardsUsed": [
+   "iso42001",
+   "opcUa",
+   "modbus",
+   "iso23894"
+  ],
+  "gapCategories": [
+   "documentation",
+   "metricsKpis",
+   "testMethods"
+  ],
+  "criticalGap": "metricsKpis",
+  "futureStandardsImpact": [
+   "trust"
+  ],
+  "priorityOpportunity": "implementationGuide",
+  "roadmapPriorities": {
+   "timeframe": {
+    "fundamental": "near",
+    "readiness": "na",
+    "evaluation": "mid",
+    "guardrails": "near",
+    "humanAiTeaming": "near",
+    "taskSpecific": "near",
+    "derisking": "near",
+    "functionalSafety": "near"
+   },
+   "notes": {}
+  },
+  "deploymentLocation": [
+   "privateCloud"
+  ],
+  "trainingLocation": [
+   "publicCloud"
+  ],
+  "digitalInfrastructure": [
+   "none"
+  ],
+  "rolloutScale": "site",
+  "availability": "periodic",
+  "dataSources": [
+   "vision",
+   "documents"
+  ],
+  "dataCharacteristics": [
+   "realTime",
+   "batch",
+   "partiallyLabeled"
+  ],
+  "aiFunction": [
+   "detectClassify"
+  ],
+  "aiOutput": [
+   "recommendedAction"
+  ],
+  "systemInteraction": [
+   "sendsCommands"
+  ],
+  "developmentApproach": [
+   "inHouse"
+  ],
+  "digitalTwinUsed": "yes",
+  "modelLifecycle": "periodicRetrain",
+  "trustFactor": "accuracy",
+  "transferability": "medium",
+  "rdNeeded": "yes",
+  "gapTimeframe": "near",
+  "roadmapNoteRows": [],
+  "textFields": [
+   "summary",
+   "manufacturingTask",
+   "narrative",
+   "intendedOutcome",
+   "actualOutcome",
+   "overrideAuthority",
+   "riskMitigation",
+   "standardsShortfall",
+   "gapDetail",
+   "dataModalityVolume",
+   "latencyRequirement",
+   "digitalTwinDescription",
+   "openSourceTools",
+   "keyLessons",
+   "informalPractices",
+   "gapTitle",
+   "publishedStandards",
+   "inDevelopmentStandards",
+   "recommendation",
+   "currentAlternative",
+   "addressingOrganizations",
+   "rdDetail"
+  ]
+ },
+ {
+  "n": 49,
+  "title": "Few-shot defect detection for low-volume aerospace machined parts",
+  "organizationType": [
+   "government"
+  ],
+  "organizationSize": "20to100",
+  "contactConsent": "yes",
+  "submitterRole": "Program manager",
+  "publishName": "yes",
+  "maturity": "conceptRd",
+  "outcomeClassification": "tooEarly",
+  "regulatedProcess": "yes",
+  "processType": "continuous",
+  "businessSector": [
+   "aerospace",
+   "defense"
+  ],
+  "subDomain": [
+   "qualityControl"
+  ],
+  "isa95Level": [
+   "l2"
+  ],
+  "priorApproach": "ruleBased",
+  "priorEffort": "longer",
+  "analyticalGoal": [
+   "descriptive",
+   "prescriptive"
+  ],
+  "aiTechnologyType": [
+   "foundationModel",
+   "taskSpecificMl"
+  ],
+  "taskSpecificMlTypes": [
+   "cnn"
+  ],
+  "foundationModelTypes": [
+   "llm"
+  ],
+  "knowledgePhysicsTypes": [],
+  "interactionModel": "humanInTheLoop",
+  "directUsers": [
+   "qualityInspector",
+   "processAutomationEngineer",
+   "dataScientist"
+  ],
+  "quantifiedBenefit": {
+   "selected": [
+    "notYetMeasured"
+   ],
+   "percent": {}
+  },
+  "investment": "50to250k",
+  "paybackPeriod": "notAchieved",
+  "barriersToScale": [
+   "dataAvailability"
+  ],
+  "dataInteropChallenges": [
+   "contextualization",
+   "legacyEquipment"
+  ],
+  "safetyCritical": "yes",
+  "severity": "moderate",
+  "operatorTrainingRequired": "yes",
+  "verificationScope": [
+   "none"
+  ],
+  "verificationMethod": [
+   "digitalTwinSim",
+   "abShadow"
+  ],
+  "monitoringCadence": [
+   "notMonitored"
+  ],
+  "monitoringScope": [
+   "noFormal"
+  ],
+  "failureManagement": [
+   "humanTakesOver"
+  ],
+  "standardsUsed": [
+   "ethernetIp",
+   "modbus",
+   "profinet",
+   "sparkplug"
+  ],
+  "gapCategories": [
+   "terminology",
+   "testMethods"
+  ],
+  "criticalGap": "terminology",
+  "futureStandardsImpact": [
+   "interoperability",
+   "reducedCost"
+  ],
+  "priorityOpportunity": "conformanceTesting",
+  "roadmapPriorities": {
+   "timeframe": {
+    "fundamental": "long",
+    "readiness": "near",
+    "evaluation": "near",
+    "guardrails": "near",
+    "humanAiTeaming": "near",
+    "taskSpecific": "near",
+    "derisking": "na",
+    "functionalSafety": "near"
+   },
+   "notes": {}
+  },
+  "deploymentLocation": [
+   "hybrid",
+   "privateCloud"
+  ],
+  "trainingLocation": [
+   "publicCloud"
+  ],
+  "digitalInfrastructure": [
+   "knowledgeGraph"
+  ],
+  "rolloutScale": "limited",
+  "availability": "continuous",
+  "dataSources": [
+   "mes",
+   "history",
+   "vision",
+   "documents"
+  ],
+  "dataCharacteristics": [
+   "nearRealTime",
+   "labeled"
+  ],
+  "aiFunction": [
+   "detectClassify",
+   "optimize",
+   "generate"
+  ],
+  "aiOutput": [
+   "generatedText"
+  ],
+  "systemInteraction": [
+   "recommendsToHumans"
+  ],
+  "developmentApproach": [
+   "coDeveloped",
+   "research"
+  ],
+  "digitalTwinUsed": "no",
+  "modelLifecycle": "continuousRetrain",
+  "trustFactor": "humanOversight",
+  "transferability": "medium",
+  "roadmapNoteRows": [],
+  "textFields": [
+   "summary",
+   "manufacturingTask",
+   "narrative",
+   "intendedOutcome",
+   "actualOutcome",
+   "overrideAuthority",
+   "riskMitigation",
+   "standardsShortfall",
+   "gapDetail",
+   "dataModalityVolume",
+   "latencyRequirement",
+   "regulatoryFramework",
+   "trainingBasis",
+   "foundationModelUsed",
+   "openSourceTools",
+   "keyLessons",
+   "informalPractices"
+  ]
+ },
+ {
+  "n": 50,
+  "title": "Seam and fill-level inspection on can seamers",
+  "organizationType": [
+   "systemIntegrator"
+  ],
+  "organizationSize": "100to500",
+  "contactConsent": "yes",
+  "submitterRole": "Controls engineer",
+  "publishName": "no",
+  "maturity": "conceptRd",
+  "outcomeClassification": "tooEarly",
+  "regulatedProcess": "yes",
+  "processType": "continuous",
+  "businessSector": [
+   "consumerGoods",
+   "foodBeverage"
+  ],
+  "subDomain": [
+   "qualityControl"
+  ],
+  "isa95Level": [
+   "l1",
+   "l2"
+  ],
+  "priorApproach": "notDone",
+  "priorEffort": "withinPersonHour",
+  "analyticalGoal": [
+   "diagnostic"
+  ],
+  "aiTechnologyType": [
+   "taskSpecificMl"
+  ],
+  "taskSpecificMlTypes": [
+   "cnn"
+  ],
+  "foundationModelTypes": [],
+  "knowledgePhysicsTypes": [],
+  "interactionModel": "humanOnTheLoop",
+  "directUsers": [
+   "machineOperator"
+  ],
+  "quantifiedBenefit": {
+   "selected": [
+    "notYetMeasured"
+   ],
+   "percent": {}
+  },
+  "investment": "50to250k",
+  "paybackPeriod": "notAchieved",
+  "barriersToScale": [
+   "ioVerification"
+  ],
+  "dataInteropChallenges": [],
+  "safetyCritical": "no",
+  "severity": "",
+  "operatorTrainingRequired": "no",
+  "verificationScope": [
+   "none"
+  ],
+  "verificationMethod": [
+   "fieldTrial"
+  ],
+  "monitoringCadence": [
+   "periodic"
+  ],
+  "monitoringScope": [
+   "accuracy",
+   "humanReview"
+  ],
+  "failureManagement": [
+   "humanTakesOver"
+  ],
+  "standardsUsed": [
+   "mqtt",
+   "modbus"
+  ],
+  "gapCategories": [
+   "testMethods",
+   "conformity"
+  ],
+  "criticalGap": "testMethods",
+  "futureStandardsImpact": [
+   "aiPerformance",
+   "regulatoryApproval",
+   "reducedCost"
+  ],
+  "priorityOpportunity": "conformanceTesting",
+  "roadmapPriorities": {
+   "timeframe": {
+    "fundamental": "mid",
+    "readiness": "mid",
+    "evaluation": "near",
+    "guardrails": "near",
+    "humanAiTeaming": "na",
+    "taskSpecific": "long",
+    "derisking": "mid",
+    "functionalSafety": "mid"
+   },
+   "notes": {}
+  },
+  "deploymentLocation": [
+   "edge",
+   "onDevice"
+  ],
+  "trainingLocation": [
+   "edge"
+  ],
+  "digitalInfrastructure": [
+   "verticalData",
+   "horizontalData"
+  ],
+  "rolloutScale": "limited",
+  "availability": "continuous",
+  "dataSources": [
+   "documents",
+   "energy",
+   "processMeasurements",
+   "operatorInput"
+  ],
+  "dataCharacteristics": [
+   "realTime",
+   "historical",
+   "labeled"
+  ],
+  "aiFunction": [
+   "diagnose"
+  ],
+  "aiOutput": [
+   "recommendedAction",
+   "alert"
+  ],
+  "systemInteraction": [
+   "readOnly"
+  ],
+  "developmentApproach": [
+   "openSource",
+   "vendor"
+  ],
+  "digitalTwinUsed": "no",
+  "modelLifecycle": "periodicRetrain",
+  "trustFactor": "humanOversight",
+  "transferability": "high",
+  "roadmapNoteRows": [
+   "fundamental"
+  ],
+  "textFields": [
+   "summary",
+   "manufacturingTask",
+   "narrative",
+   "intendedOutcome",
+   "actualOutcome",
+   "overrideAuthority",
+   "riskMitigation",
+   "standardsShortfall",
+   "gapDetail",
+   "dataModalityVolume",
+   "latencyRequirement",
+   "regulatoryFramework",
+   "openSourceTools",
+   "keyLessons",
+   "informalPractices"
+  ]
+ }
+]

@@ -1,0 +1,16 @@
+node_modules
+.next
+.cache
+.git
+.env
+.env.*
+!.env.example
+prisma/dev.db
+prisma/dev.db-journal
+*.db
+docs
+tests
+.vscode
+*.tsbuildinfo
+npm-debug.log*
+README.md

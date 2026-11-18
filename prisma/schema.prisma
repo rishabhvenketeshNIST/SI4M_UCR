@@ -1,0 +1,229 @@
+// Prisma schema for the AI-in-Manufacturing Use Case Repository (UCR).
+//
+// Form v7 (Nov 2026) is defined as data in src/lib/formDefinition.ts, so a
+// UseCase row holds only identity, workflow and submitter columns plus the
+// complete answer document as JSON (`answers`, keyed by question id). Every
+// categorical answer is mirrored into UseCaseFacet so Browse / SDO filters
+// stay indexed SQL. Changing the form no longer needs a migration.
+//
+// SQLite is used for local-prototype simplicity; swap the datasource to
+// Postgres/MySQL later without touching application code.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model UseCase {
+  id String @id @default(cuid())
+
+  // Mirrored from answers.title / answers.summary for listing and sorting
+  title       String
+  summary     String @default("")
+  formVersion Int    @default(7)
+  answers     String @default("{}") // JSON document keyed by question id (src/lib/formDefinition.ts)
+
+  // --- Submitter (from the account; whether the name is shown publicly is
+  //     the submitter's own answer, answers.publishName) ---
+  submitterName  String?
+  submitterOrg   String?
+  submitterEmail String?
+
+  submittedByUserId String?
+  submittedBy       User?   @relation(fields: [submittedByUserId], references: [id], onDelete: SetNull)
+
+  // Publication workflow — see src/lib/useCaseWorkflow.ts: draft -> pending
+  // -> published. Only "published" rows are public. Edits to a published
+  // use case are held in a UseCaseRevision until an admin approves them.
+  status      String    @default("draft") // draft | pending | published
+  submittedAt DateTime?
+  publishedAt DateTime?
+  reviewNote  String?
+
+  // True for generated demonstration data (none shipped with form v7 yet).
+  synthetic Boolean @default(false)
+
+  facets    UseCaseFacet[]
+  revisions UseCaseRevision[]
+
+  // Semantic search: JSON-encoded embedding vector
+  embedding String?
+  // Embedding of the "what specifically is missing" answer, used to cluster
+  // related gap statements (src/lib/gapIntelligence.ts)
+  gapEmbedding String?
+
+  gapLinks StandardsGapUseCase[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([status])
+  @@index([submittedByUserId])
+}
+
+// One row per (question, selected option) for every categorical answer of a
+// use case — rebuilt whenever answers change (src/lib/useCaseData.ts).
+model UseCaseFacet {
+  id        String  @id @default(cuid())
+  useCaseId String
+  useCase   UseCase @relation(fields: [useCaseId], references: [id], onDelete: Cascade)
+  fieldId   String
+  value     String
+
+  @@index([fieldId, value])
+  @@index([useCaseId])
+}
+
+// A proposed change to a *published* use case: the complete proposed answer
+// document (same JSON shape as UseCase.answers), its status (draft ->
+// pending -> approved | rejected), and the review decision. At most one
+// revision per use case is open (draft or pending) at a time.
+model UseCaseRevision {
+  id        String  @id @default(cuid())
+  useCaseId String
+  useCase   UseCase @relation(fields: [useCaseId], references: [id], onDelete: Cascade)
+
+  data   String // JSON-encoded answers
+  status String @default("draft") // draft | pending | approved | rejected
+
+  submittedAt DateTime?
+  reviewedAt  DateTime?
+  reviewNote  String?
+
+  createdByUserId  String?
+  createdBy        User?   @relation("revisionsCreated", fields: [createdByUserId], references: [id], onDelete: SetNull)
+  reviewedByUserId String?
+  reviewedBy       User?   @relation("revisionsReviewed", fields: [reviewedByUserId], references: [id], onDelete: SetNull)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([useCaseId, status])
+}
+
+model User {
+  id           String  @id @default(cuid())
+  email        String  @unique
+  name         String
+  organization String?
+  passwordHash String
+
+  role   String @default("user") // "user" | "admin"
+  status String @default("pending") // "pending" | "approved" | "denied"
+
+  createdAt  DateTime  @default(now())
+  approvedAt DateTime?
+
+  sessions          Session[]
+  useCases          UseCase[]
+  revisionsCreated  UseCaseRevision[]   @relation("revisionsCreated")
+  revisionsReviewed UseCaseRevision[]   @relation("revisionsReviewed")
+}
+
+// ---------------------------------------------------------------------
+// SDO standards intelligence (src/lib/gapIntelligence.ts, prioritization.ts)
+// ---------------------------------------------------------------------
+
+// A consolidated standards gap: a cluster of published use cases that
+// name the same gap category as most critical and describe it similarly.
+// Rebuilt deterministically from the data; review/override fields survive
+// rebuilds (clusters are matched to existing records by evidence overlap).
+model StandardsGap {
+  id          String @id @default(cuid())
+  key         String @unique // stable cluster key, e.g. "testMethods#2"
+  category    String // gap category option key (or free text)
+  title       String // deterministic: category + dominant function / AI type
+  description String // the cluster's medoid gap statement (submitter wording)
+  status      String @default("candidate") // candidate | reviewed | approved | merged | dismissed
+
+  // Human review
+  reviewNote       String?
+  reviewedByUserId String?
+  reviewedAt       DateTime?
+  mergedIntoId     String?
+
+  // Manual priority override with justification (prioritization engine)
+  priorityOverride      Float?
+  overrideJustification String?
+
+  // Roadmap decision (human-approved timeframe)
+  decidedTimeframe String? // near | mid | long
+  decisionNote     String?
+
+  // Snapshot of deterministic aggregates at last rebuild (JSON GapAggregates)
+  aggregates String @default("{}")
+
+  useCases StandardsGapUseCase[]
+  packages GapPackage[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([category])
+  @@index([status])
+}
+
+// Evidence link between a consolidated gap and a use case.
+model StandardsGapUseCase {
+  id        String       @id @default(cuid())
+  gapId     String
+  gap       StandardsGap @relation(fields: [gapId], references: [id], onDelete: Cascade)
+  useCaseId String
+  useCase   UseCase      @relation(fields: [useCaseId], references: [id], onDelete: Cascade)
+  source    String // critical (named as most critical) | category (listed as a gap) | manual
+  confidence Float // cosine similarity of the gap statement to the cluster medoid (1 for manual)
+
+  @@unique([gapId, useCaseId])
+  @@index([useCaseId])
+}
+
+// An AI-assisted technical evidence package for a gap, with provenance.
+model GapPackage {
+  id        String       @id @default(cuid())
+  gapId     String
+  gap       StandardsGap @relation(fields: [gapId], references: [id], onDelete: Cascade)
+  content   String // JSON TechnicalPackage (deterministic + AI sections, labelled); the model's draft is never overwritten
+  provider  String
+  model     String
+  promptVersion String
+  createdByUserId String?
+  createdAt DateTime @default(now())
+
+  // Human review (src/lib/packageReview.ts)
+  status           String    @default("draft") // draft | under_review | approved
+  reviewedContent  String? // JSON: reviewer-edited draft sections, keyed by section
+  sectionReviews   String? // JSON: per-section { state: pending|accepted|needsWork, note, updatedAt, userId }
+  reviewedAt       DateTime?
+  reviewedByUserId String?
+  revisionOfId     String? // package this one was regenerated from (guided by its feedback)
+
+  @@index([gapId])
+}
+
+// Audit trail for SDO decisions and exports.
+model AuditEvent {
+  id        String   @id @default(cuid())
+  userId    String?
+  action    String // e.g. gap.review, gap.override, gap.decide, gaps.rebuild, package.generate, export
+  target    String? // record id or export kind
+  detail    String? // JSON
+  createdAt DateTime @default(now())
+
+  @@index([action])
+  @@index([createdAt])
+}
+
+model Session {
+  id        String   @id @default(cuid())
+  token     String   @unique
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+
+  @@index([userId])
+}
